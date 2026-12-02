@@ -5992,7 +5992,7 @@ jaxafe ki	phrase	l	conj: right after (_+ sentence_), as soon as	konj: tuj post k
 ji	root	l	conj: and	konj: kaj	conj: y (_"e" ante i-/hi-_)	500 maxim pimpan genulexi ji fikso, bage 1 de lista 500			Putunhwa (和 “ho”, 及 “ji”), Espanisa (y), Rusisa (и “i”)												TRUE	
 kam	root	l	conj: _yes/no question particle_; or (whether)	konj: ĉu	conj: _partícula interrogativa de sí/no_; o si	500 maxim pimpan genulexi ji fikso, bage 1 de lista 500			Niponsa (か “ka”), Hindi (क्या “kya”), Swahilisa (kama)												TRUE	
 kama	root	l	conj (introduces alternate possibility): whether	konj (enkondukas alian eblecon): ĉu (...ĉu...)	conj (introduce posibilidad alterna): ya sea			kompara: ku_kam	Am oko kam.												TRUE	
-ki	root	l	conj: that	konj: ke	conj: que	500 maxim pimpan genulexi ji fikso, bage 1 de lista 500		kompara: feki	Fransesa (que), Espanisa (que), Hindi (कि “ki”), Parsisa (که “ke”)												TRUE	
+ki	root	l	conj: that	konj: ke	conj: que	500 maxim pimpan genulexi ji fikso, bage 1 de lista 500		kompara: feki	Fransesa (que), Espanisa (que), Hindi (कि “ki”), Parsisa (که “ke”), Turkisa (ki)												TRUE	
 ki fe folo	phrase	l	conj: (such) that, (so) that	konj: (tiel) ke	conj: de tal manera que, de modo que				ki, fe, folo												TRUE	
 ki kos to	phrase	l	conj: (such) that, (so) that	konj: (tiel) ke	conj: de tal manera que, de modo que				ki, kos, to												TRUE	
 kom	root	l	conj: as (_comparable to_), than (_as compared with_)	konj: ol, kiel	conj: como (_comparación de igualdad_), que (_comparación de desigualdad_)	500 maxim pimpan genulexi ji fikso, bage 2 de lista 500			Am oko kompara. Fransesa (comme), Espanisa (como), Swahilisa (kama), Arabisa (كَمَا “kama”, كـ “ka”)												TRUE	
@@ -9919,9 +9919,9 @@ ziter	root	b	n: zither	s: citro		musikatul			Englisa (zither), Espanisa (cítara
 alpiziter	derived	b	n: Alpine zither	s: alpa citro					Alpi + ziter												FALSE	3
 niponziter	derived	b	n: koto	s: kotoo					Nipon + ziter												FALSE	2
 cungwoziter	derived	b	n: qin, guqin	s: guĉino					Cungwo + ziter												FALSE	2
-mikrobioyen	derived	b	n: microbe, germ, microorganism	s: mikrobo					mikro + bio + -yen												FALSE	4
-hewanbio	derived	b	n: fauna, animal life	s: faŭno, bestaro					hewan + bio												FALSE	5
-plantabio	derived	b	n: flora, plant life	s: flaŭro, vegetaĵaro					planta + bio												FALSE	5
+mikrobioyen	derived	b	n: microbe, germ, microorganism	s: mikrobo		bio			mikro + bio + -yen												FALSE	4
+hewanbio	derived	b	n: fauna, animal life	s: faŭno, bestaro		bio			hewan + bio												FALSE	5
+plantabio	derived	b	n: flora, plant life	s: flaŭro, vegetaĵaro		bio			planta + bio												FALSE	5
 labastayti	derived	b.oj.ayna	n: changing; v.tr (optional use of se): change clothes	s: vestoŝanĝo; v.tr (nedeviga uzo de se): ŝanĝi la vestojn					labas + tayti												FALSE	4
 xulidom	derived	b	n: repair shop, service station	s: riparejo		dom			xuli + -dom												FALSE	5
 milkiwakilyen	derived	b	n: (real) estate agent, realtor	s: nemoveblaĵa makleristo, dommakleristo		profesi			milki + wakil + -yen												FALSE	4
@@ -9958,8 +9958,8 @@ efetogili	derived	t	adj: executive	adj: plenuma					efeto + -gi + -li											
 efetogijogay	derived	b	n: executive dysfunction	s: plenuma perturbo					efeto + -gi + jogay												FALSE	
 nigalujogay	derived	b	n: dysphagia	s: disfagio					nigalu + jogay												FALSE	
 xwexijogay	derived	b	n: learning disability	s: lernomalkapablo, lernomalordo, lernomafacilo					xwexi + jogay												FALSE	
-yamjogay	derived	b	n: eating disorder	s: nutromalsano, nutromalordo, malordo de la manĝokonduto					yam + jogay												FALSE	
-panikojogay	derived	b	n: panic disorder	s: panika perturbo					paniko + jogay												FALSE	
+yamjogay	derived	b	n: eating disorder	s: nutromalsano, nutromalordo, malordo de la manĝokonduto		medis			yam + jogay												FALSE	
+panikojogay	derived	b	n: panic disorder	s: panika perturbo		medis			paniko + jogay												FALSE	
 parlamenyen	derived	b	n: member of parliament, congressman, deputy	s: parlamentano, (leĝdona) kongresano, deputito, nacia asembleano					parlamen + -yen												FALSE	
 legafaleli	derived	t	adj: legislative, lawmaking	adj: leĝdona					lega + fale + -li												FALSE	
 hukimuli	derived	t	adj: judicial	adj: juĝa					hukimu + -li												FALSE	
@@ -9976,9 +9976,9 @@ Pegaso	proper word	su n	prop n: Pegasus	prop n: Pegaso		name, mito			Englisa (Pe
 Perseo	proper word	su n	prop n: Perseus	prop n: Perseo		name, mito			Englisa (Perseus), Espanisa (Perseo), Fransesa (Persée), Rusisa (Персей “Persey”), Doycisa (Perseus), Indonesisa (Perseus), Hindi (पेर्सेउस “Perseus”), Arabisa (فِرْسَاوُس “Firsawus”), Swahilisa (Farisi), Parsisa (برساووش “Barsavux”, پرسئوس “Perseus”), Turkisa (Perseus), Putunhwa (珀耳修斯 “Pwoeryowsi), Koreasa (페르세우스 “Peruseusu”), Niponsa (ペルセウス “Peruseusu”), Vyetnamsa (Perseus)												FALSE	
 gunguyen	derived	b	n: archer	s: arkisto					gungu + -yen			pamarkoyen									FALSE	
 pamarkoyen	derived	b	n: archer	s: arkisto					pam + arko + -yen			gunguyen									FALSE	
-																					FALSE	
-																					FALSE	
-																					FALSE	
+lumindyodo	derived	b	n: light-emitting diode, LED	s: lum-eliganta diodo		tul			lumin + dyodo												FALSE	
+xogyomarka	derived	b	n: trademark	s: komercmarko		ekonomi			xogyo + marka												FALSE	
+pudrasukeri	derived	b	n: powdered sugar	s: pulvorsukero, sukerpulvoro					pudra + sukeri												FALSE	
 																					FALSE	
 																					FALSE	
 																					FALSE	
