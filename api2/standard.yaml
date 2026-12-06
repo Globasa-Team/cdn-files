@@ -82511,6 +82511,41 @@ ciberneti:
       Parsisa: سیبرنتیک &ldquo;sibrantik&rdquo;
       Rusisa: кибернетика &ldquo;kibernetika&rdquo;
       Turkisa: sibernetik
+cibersatu:
+  term: cibersatu
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: smart watch'
+    epo:
+    - - 's: saĝhorloĝo'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - smart watch
+    epo:
+      s:
+      - saĝhorloĝo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - ciber-
+    - +
+    - satu
 cibertahta:
   term: cibertahta
   word class: b
@@ -203379,6 +203414,41 @@ hantasabun:
     - hanta
     - +
     - sabun
+hantasatu:
+  term: hantasatu
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: (wrist) watch'
+    epo:
+    - - 's: brakhorloĝo'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - (wrist) watch
+    epo:
+      s:
+      - brakhorloĝo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - hanta
+    - +
+    - satu
 hantatul:
   term: hantatul
   word class: b
@@ -244046,6 +244116,41 @@ jebulampu:
     - jebu
     - +
     - lampu
+jebusatu:
+  term: jebusatu
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: pocket watch'
+    epo:
+    - - 's: poŝhorloĝo'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - pocket watch
+    epo:
+      s:
+      - poŝhorloĝo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - jebu
+    - +
+    - satu
 jedwal:
   term: jedwal
   word class: b.oj
@@ -318861,7 +318966,7 @@ limafasul:
     ara: []
   etymology:
     derived:
-    - lima
+    - lima_xaher
     - +
     - fasul
 limagon:
@@ -398567,7 +398672,7 @@ om:
       Turkisa: om
       Vyetnamsa: '&ocirc;m, ohm'
     am kompara:
-      Om: Om
+      Om_name: Om_name
 om_name:
   term: Om
   word class: su n
@@ -451113,14 +451218,14 @@ rinjon:
   trans:
     eng:
     - - 'n: bell'
-    - - 'n: alarm (<em>time</em>)'
+    - - 'n (time): alarm'
     - - 'v.intr: ring'
     epo:
     - - 's: sonorilo'
     - - 'v.ntr: sonori'
     spa:
     - - 's: campana'
-    - - 's: alarma (<em>hora</em>)'
+    - - 's (hora): alarma'
     - - 'v.intr: sonar'
       - repicar
     deu: []
@@ -451132,7 +451237,9 @@ rinjon:
   trans_v2:
     eng:
       "n":
-      - alarm (<em>time</em>)
+      - bell
+      n (time):
+      - alarm
       v.intr:
       - ring
     epo:
@@ -451142,7 +451249,9 @@ rinjon:
       - sonori
     spa:
       s:
-      - alarma (<em>hora</em>)
+      - campana
+      s (hora):
+      - alarma
       v.intr:
       - sonar
       - repicar
@@ -451172,6 +451281,41 @@ rinjon:
       Telugusa: రింగ్&zwnj;టోన్ &ldquo;rington&rdquo;
       Turkisa: zır zır
       Vyetnamsa: reng &ldquo;zeng&rdquo;, b&iacute;nh bong &ldquo;bin bong&rdquo;
+rinjonsatu:
+  term: rinjonsatu
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: alarm clock'
+    epo:
+    - - 's: vekhorloĝo'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - alarm clock
+    epo:
+      s:
+      - vekhorloĝo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - rinjon
+    - +
+    - saatu
 rioko:
   term: rioko
   word class: b.oj
@@ -467001,54 +467145,86 @@ satu:
     - - 'n: hour'
       - time
       - <em>h</em>
+    - - 'n (shortened): clock'
+      - watch
     epo:
     - - 's: horo'
+    - - 's (kurtigita): horloĝo'
     spa:
     - - 's: hora'
+    - - 's (acortado): reloj'
     deu:
     - - 'S: Stunde'
+    - - 'S (verkürzt): Uhr'
+      - Armbanduhr
     fra:
     - - 'n: heure'
+    - - 'n (abrégé) : horloge'
+      - montre
     rus:
     - - 'сущ: час'
+    - - 'сущ. (сокр.): часы'
     zho:
     - - '名: 小时'
       - 钟头
+    - - '名(缩写): 钟'
+      - 手表
     hin:
     - - 'सं: घंटा'
+    - - 'सं (संक्षिप्त): घड़ी'
     ara:
-    - - 'اسم: سَاعَة'
+    - - 'اسم: سَاعَة؛ اسم (مختصر): سَاعَة (جِهَاز)، سَاعَة يَد'
   trans_v2:
     eng:
       "n":
       - hour
       - time
       - <em>h</em>
+      n (shortened):
+      - clock
+      - watch
     epo:
       s:
       - horo
+      s (kurtigita):
+      - horloĝo
     spa:
       s:
       - hora
+      s (acortado):
+      - reloj
     deu:
       S:
       - Stunde
+      S (verkürzt):
+      - Uhr
+      - Armbanduhr
     fra:
       "n":
       - heure
+      n (abrégé):
+      - horloge
+      - montre
     rus:
       сущ:
       - час
+      сущ. (сокр.):
+      - часы
     zho:
       名:
       - 小时
       - 钟头
+      名(缩写):
+      - 钟
+      - 手表
     hin:
       सं:
       - घंटा
+      सं (संक्षिप्त):
+      - घड़ी
     ara:
-      اسم:
-      - سَاعَة
+      'اسم: سَاعَة؛ اسم (مختصر)':
+      - سَاعَة (جِهَاز)، سَاعَة يَد
   etymology:
     natlang:
       Arabisa: ساعة &ldquo;saha&rdquo;
@@ -485834,6 +486010,41 @@ solapul:
     - sola
     - +
     - -pul
+solasatu:
+  term: solasatu
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: sundial'
+    epo:
+    - - 's: sunhorloĝo'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - sundial
+    epo:
+      s:
+      - sunhorloĝo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - sola
+    - +
+    - satu
 solasistema:
   term: Solasistema
   word class: b
