@@ -148098,6 +148098,46 @@ ewrekado:
     - ewreka
     - +
     - -do
+ewro:
+  term: ewro
+  word class: b
+  category: root
+  trans:
+    eng:
+    - - 'n: euro'
+    epo:
+    - - 's: eŭro'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - euro
+    epo:
+      s:
+      - eŭro
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    natlang:
+      Doycisa: Euro
+      Englisa: euro
+      Espanisa: euro
+      Fransesa: euro
+      Indonesisa: euro
+      Rusisa: евро &ldquo;evro&rdquo;
+      Turkisa: euro
+      Vyetnamsa: euro
 ewropa:
   term: Ewropa
   word class: su n
@@ -226444,6 +226484,55 @@ incu:
     - in
     - +
     - -cu
+indekse:
+  term: indekse
+  word class: b.oj
+  category: root
+  trans:
+    eng:
+    - - 'n: index'
+    - - 'v.tr: index'
+    epo:
+    - - 's: indekso'
+    - - 'v.tr: indeksi'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - index
+      v.tr:
+      - index
+    epo:
+      s:
+      - indekso
+      v.tr:
+      - indeksi
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    natlang:
+      Doycisa: Index
+      Englisa: index
+      Espanisa: '&iacute;ndice'
+      Fransesa: index
+      Indonesisa: indeks
+      Italisa: indice
+      Niponsa: インデックス &ldquo;indekusu&rdquo;
+      Portugalsa: '&iacute;ndice'
+      Putunhwa: 引得 &ldquo;inde&rdquo;
+      Rusisa: индекс &ldquo;indeks&rdquo;
+      Turkisa: endeks
 indexali:
   term: indexali
   word class: t
@@ -263602,6 +263691,91 @@ kanoe:
       Pilipinasa: kano, kanoe
       Rusisa: каноэ &ldquo;kanoe&rdquo;
       Turkisa: kano
+kanola:
+  term: kanola
+  word class: b
+  category: root
+  trans:
+    eng:
+    - - 'n: canola'
+      - colza
+      - rapeseed
+      - <em>Brassica napus</em>
+    epo:
+    - - 's: olenapo'
+      - kolzo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - canola
+      - colza
+      - rapeseed
+      - <em>Brassica napus</em>
+    epo:
+      s:
+      - olenapo
+      - kolzo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    natlang:
+      Englisa: canola
+      Espanisa: canola
+      Hindi: कैनोला &ldquo;kenola&rdquo;
+      Indonesisa: kanola
+      Parsisa: کانولا &ldquo;kanola&rdquo;
+      Turkisa: kanola
+kanolayow:
+  term: kanolayow
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: canola oil'
+      - colza oil
+      - rapeseed oil
+    epo:
+    - - 's: oleo de kolzo'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - canola oil
+      - colza oil
+      - rapeseed oil
+    epo:
+      s:
+      - oleo de kolzo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - kanola
+    - +
+    - yow
 kanon:
   term: kanon
   word class: b
@@ -270177,6 +270351,53 @@ katalisi:
       Pilipinasa: katalisis
       Rusisa: катализ &ldquo;kataliz&rdquo;
       Turkisa: kataliz
+katalogo:
+  term: katalogo
+  word class: b.oj
+  category: root
+  trans:
+    eng:
+    - - 'n: catalog(ue)'
+    - - 'v.tr: catalog(ue)'
+    epo:
+    - - 's: katalogo'
+    - - 'v.tr: katalogi'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - catalog(ue)
+      v.tr:
+      - catalog(ue)
+    epo:
+      s:
+      - katalogo
+      v.tr:
+      - katalogi
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    natlang:
+      Doycisa: Katalog
+      Fransesa: catalogue
+      Indonesisa: katalog
+      Koreasa: 카탈로그 &ldquo;katallogu&rdquo;
+      Niponsa: カタログ &ldquo;katarogu&rdquo;
+      Parsisa: کاتالوگ &ldquo;katalog&rdquo;
+      Rusisa: каталог &ldquo;katalog&rdquo;
+      Swahilisa: katalogi
+      Turkisa: katalog
 katalu:
   term: katalu
   word class: b
@@ -281313,6 +281534,48 @@ kobalto:
       Telugusa: కోబాల్ట్ &ldquo;kobalt&rdquo;
       Turkisa: kobalt
       Vyetnamsa: coban
+kobaya:
+  term: kobaya
+  word class: b
+  category: root
+  trans:
+    eng:
+    - - 'n: gunea pig'
+      - cavy
+      - <em>Cavia</em>
+    epo:
+    - - 's: kobajo'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - gunea pig
+      - cavy
+      - <em>Cavia</em>
+    epo:
+      s:
+      - kobajo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    natlang:
+      Englisa: cavy
+      Espanisa: cobaya, cuy
+      Fransesa: cobaye
+      Italisa: cavia
+      Pilipinasa: kuyo
+      Turkisa: kobay
 koberi:
   term: koberi
   word class: b.oj
@@ -310888,6 +311151,7 @@ lefelexi:
       - prolog(ue)
     epo:
     - - 's: antaŭparolo'
+      - prologo
     spa:
     - - 's: prólogo'
       - preámbulo
@@ -310919,6 +311183,7 @@ lefelexi:
     epo:
       s:
       - antaŭparolo
+      - prologo
     spa:
       s:
       - prólogo
@@ -343647,6 +343912,47 @@ maxina:
       Rusisa: машина &ldquo;maxina&rdquo;
       Swahilisa: mashine
       Turkisa: makine
+maxkommarka:
+  term: maxkommarka
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: greater-than sign'
+      - '&gt;'
+    epo:
+    - - 's: pliosigno'
+      - '&gt;'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - greater-than sign
+      - '&gt;'
+    epo:
+      s:
+      - pliosigno
+      - '&gt;'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - max
+    - +
+    - kom
+    - +
+    - marka
 maxkurtocu:
   term: maxkurtocu
   word class: b.nenoj
@@ -352736,6 +353042,41 @@ metode:
       Parsisa: متد &ldquo;metod&rdquo;
       Rusisa: метод &ldquo;metod&rdquo;
       Turkisa: metod
+metodelari:
+  term: metodelari
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: methodology'
+    epo:
+    - - 's: metodaro'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - methodology
+    epo:
+      s:
+      - metodaro
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - metode
+    - +
+    - lari
 metodeli:
   term: metodeli
   word class: t
@@ -357295,6 +357636,47 @@ minimumya:
     - minimum
     - +
     - -ya
+minkommarka:
+  term: minkommarka
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: less-than sign'
+      - '&lt;'
+    epo:
+    - - 's: malpliosigno'
+      - '&lt;'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - less-than sign
+      - '&lt;'
+    epo:
+      s:
+      - malpliosigno
+      - '&lt;'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - min
+    - +
+    - kom
+    - +
+    - marka
 minmo:
   term: minmo
   word class: m
@@ -410236,8 +410618,8 @@ paradis:
       Parsisa: فرادیس &ldquo;faradis&rdquo;, پردیس &ldquo;pardis&rdquo;, فردوس &ldquo;ferdos&rdquo;
       Pilipinasa: paraiso
       Swahilisa: paradiso
-paradispoiu:
-  term: paradispoiu
+paradispiu:
+  term: paradispiu
   word class: b
   category: derived
   trans:
@@ -451415,7 +451797,7 @@ rinjonsatu:
     derived:
     - rinjon
     - +
-    - saatu
+    - satu
 rioko:
   term: rioko
   word class: b.oj
@@ -455635,6 +456017,92 @@ rujiwagi:
     - ru-
     - +
     - jiwa
+    - +
+    - -gi
+rujotaycu:
+  term: rujotaycu
+  word class: b.nenoj
+  category: derived
+  trans:
+    eng:
+    - - 'n: restoration'
+    - - 'v.ntr: be restored'
+    epo:
+    - - 's: restaŭriĝo'
+    - - 'v.ntr: restaŭriĝi'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - restoration
+      v.ntr:
+      - be restored
+    epo:
+      s:
+      - restaŭriĝo
+      v.ntr:
+      - restaŭriĝi
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - ru-
+    - +
+    - jotay
+    - +
+    - -cu
+rujotaygi:
+  term: rujotaygi
+  word class: b.oj
+  category: derived
+  trans:
+    eng:
+    - - 'n: restoration'
+    - - 'v.tr: restore'
+    epo:
+    - - 's: restaŭrado'
+    - - 'v.tr: restaŭri'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - restoration
+      v.tr:
+      - restore
+    epo:
+      s:
+      - restaŭrado
+      v.tr:
+      - restaŭri
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - ru-
+    - +
+    - jotay
     - +
     - -gi
 rujunigi:
@@ -472623,6 +473091,49 @@ semikijawi:
     - semi
     - +
     - kijawi
+seminar:
+  term: seminar
+  word class: b
+  category: root
+  trans:
+    eng:
+    - - 'n: seminar'
+    epo:
+    - - 's: seminario'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - seminar
+    epo:
+      s:
+      - seminario
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    natlang:
+      Doycisa: Seminar
+      Englisa: seminar
+      Fransesa: s&eacute;minaire
+      Indonesisa: seminar
+      Koreasa: 세미나 &ldquo;semina&rdquo;
+      Niponsa: ゼミナール &ldquo;zeminaru&rdquo;
+      Parsisa: سِمینار &ldquo;seminar&rdquo;
+      Rusisa: семинар &ldquo;seminar&rdquo;
+      Swahilisa: semina
+      Turkisa: seminer
+      Vyetnamsa: x&ecirc;mina
 seminyan:
   term: seminyan
   word class: b
@@ -549980,6 +550491,45 @@ xafefikso:
     - xafe
     - +
     - fikso
+xafelexi:
+  term: xafelexi
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: afterword'
+      - epilog(ue)
+    epo:
+    - - 's: postparolo'
+      - prologo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - afterword
+      - epilog(ue)
+    epo:
+      s:
+      - postparolo
+      - prologo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - xafe
+    - +
+    - lexi
 xafemorculi:
   term: xafemorculi
   word class: t
@@ -571829,6 +572379,49 @@ yudit:
       Telugusa: యహూదీతు &ldquo;Yahuditu&rdquo;
       Turkisa: Yudit
       Vyetnamsa: Giu-đ&iacute;t
+yuen:
+  term: yuen
+  word class: b
+  category: root
+  trans:
+    eng:
+    - - 'n: yen'
+      - yuan
+      - won
+    epo:
+    - - 's: eno'
+      - juano
+      - vono
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - yen
+      - yuan
+      - won
+    epo:
+      s:
+      - eno
+      - juano
+      - vono
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    natlang:
+      Koreasa: 원 &ldquo;won&rdquo;
+      Niponsa: 円 &ldquo;en&rdquo;
+      Putunhwa: 元 &ldquo;ywen&rdquo;
 yuenci:
   term: yuenci
   word class: b
