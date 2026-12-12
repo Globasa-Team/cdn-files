@@ -166876,6 +166876,7 @@ filtro:
     eng:
     - - 'n: filter'
     - - 'v.tr: filter'
+      - filtrate
     epo:
     - - 's: filtro'
     - - 'v.tr: filtri'
@@ -166898,6 +166899,7 @@ filtro:
       - filter
       v.tr:
       - filter
+      - filtrate
     epo:
       s:
       - filtro
@@ -222846,6 +222848,7 @@ ideylari:
   trans:
     eng:
     - - 'n: ideology'
+      - body of ideas
     epo:
     - - 's: idearo'
     spa: []
@@ -222859,6 +222862,7 @@ ideylari:
     eng:
       "n":
       - ideology
+      - body of ideas
     epo:
       s:
       - idearo
@@ -270663,7 +270667,10 @@ katalogo:
     ara: []
   etymology:
     natlang:
+      Arabisa: كَتَالُوج &ldquo;katalog&rdquo;
       Doycisa: Katalog
+      Englisa: catalog
+      Espanisa: cat&aacute;logo
       Fransesa: catalogue
       Indonesisa: katalog
       Koreasa: 카탈로그 &ldquo;katallogu&rdquo;
@@ -416955,6 +416962,135 @@ pelipis:
     natlang:
       Indonesisa: pelipis
       Pilipinasa: pilipisan, palipisan
+peluxe:
+  term: peluxe
+  word class: b
+  category: root
+  trans:
+    eng:
+    - - 'n: plush'
+      - fluff
+    - - 'n (toy): plushy'
+      - stuffed toy
+    epo:
+    - - 's: pluŝo'
+      - lanugo
+    - - 's (ludilo): pluŝaĵo'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - plush
+      - fluff
+      n (toy):
+      - plushy
+      - stuffed toy
+    epo:
+      s:
+      - pluŝo
+      - lanugo
+      s (ludilo):
+      - pluŝaĵo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    natlang:
+      Doycisa: Pl&uuml;sch, Pl&uuml;sche
+      English: plush, plushy
+      Espanisa: peluche
+      French: peluche
+      Italisa: peluscia
+      Parsisa: پولیشی &ldquo;pulixi&rdquo;
+      Turkisa: peluş
+peluxehewan:
+  term: peluxehewan
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: stuffed animal'
+      - plushy (<em>loosely</em>)
+    epo:
+    - - 's: pluŝaĵo'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - stuffed animal
+      - plushy (<em>loosely</em>)
+    epo:
+      s:
+      - pluŝaĵo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - peluxe
+    - +
+    - hewan
+peluxesim:
+  term: peluxesim
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'adj: fluffy'
+      - plush-like
+    epo:
+    - - 'adj: pluŝeca'
+      - lanugeca
+      - molpluŝa
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      adj:
+      - fluffy
+      - plush-like
+    epo:
+      adj:
+      - pluŝeca
+      - lanugeca
+      - molpluŝa
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - peluxe
+    - +
+    - sim
 pena:
   term: pena
   word class: b.oro

@@ -4688,7 +4688,7 @@ fikir	root	b.oj	n: thought; v.tr: think	s: penso; v.tr: pensi	s: pensamiento; v.
 fiksa	root	b.oj	n: fixing, affixing, attaching; v.tr: fix, affix, attach	s: fikso; v.tr: fiksi	s: fijación; v.tr: fijar, sujetar, adherir				Doycisa (Fix, fixieren), Englisa (fix, fixate, fixture), Espanisa (fijar), Fransesa (fixer), Rusisa (фиксировать “fiksirovat”), Indonesisa (fiksasi), Turkisa (fikstür)												TRUE	
 fiksyon	root	b.oj	n: fiction; v.tr: make up, fabricate	s: fikcio; v.tr: fikcii, elpensi	s: ficción; v.tr: inventar, fabricar, idear				Englisa (fiction), Fransesa (fiction), Doycisa (Fiktion), Espanisa (ficción), Rusisa (фикшен “fikxen”), Indonesisa (fiksi), Pilipinasa (piksyon), Niponsa (フィクション “fikuxon”), Telugusa (ఫిక్షన్ “pikxan”), Koreasa (픽션 “pikxxyan”)												TRUE	
 filme	root	b.oj	n: film, movie; v.tr: film	s: filmo; v.tr: filmi	s: película, filme; v.tr: filmar, rodar	500 maxim pimpan genulexi ji fikso, bage 4 de lista 500, arte			Englisa (film), Fransesa (film), Doycisa (Film), Rusisa (фильм “film”), Espanisa (filme), Indonesisa (film), Pilipinasa (pilm), Niponsa (フィルム “firumu”), Turkisa (film), Arabisa (فِلْم “film”), Parsisa (فیلم “film”), Hindi (फ़िल्म “filma”), Swahilisa (filamu)												TRUE	
-filtro	root	b.oj	n: filter; v.tr: filter	s: filtro; v.tr: filtri	s: filtro; v.tr: filtrar	tul			Englisa (filter), Espanisa (filtro), Fransesa (filtre), Rusisa (фильтр “filtr”, фильтровать “filtrovat”), Doycisa (Filter), Indonesisa (filter), Pilipinasa (pilter), Hindi (फ़िल्टर “filtar”), Niponsa (フィルター “firuta”), Turkisa (filtre), Koreasa (필터 “pilta”), Parsisa (فیلتر “filter”)						filtre; filtrer	фильтр; фильтровать					TRUE	
+filtro	root	b.oj	n: filter; v.tr: filter, filtrate	s: filtro; v.tr: filtri	s: filtro; v.tr: filtrar	tul			Englisa (filter), Espanisa (filtro), Fransesa (filtre), Rusisa (фильтр “filtr”, фильтровать “filtrovat”), Doycisa (Filter), Indonesisa (filter), Pilipinasa (pilter), Hindi (फ़िल्टर “filtar”), Niponsa (フィルター “firuta”), Turkisa (filtre), Koreasa (필터 “pilta”), Parsisa (فیلتر “filter”)						filtre; filtrer	фильтр; фильтровать					TRUE	
 filya	derived	b.oj	n: tendency, inclination; v.tr: tend (to), be inclined (to)	s: emo, inklino, tendenco; v.tr: emi, inklini	s: tendencia, inclinación; v.tr: tender (a), inclinarse (a)				fil + -ya												TRUE	
 finrasona	derived	b.oj	n: conclusion; v.tr: conclude	s: konkludo; v.tr: konkludi (ke), findecidi	s: conclusión; v.tr: concluir, deducir	palalogi			fin- + rasona												TRUE	
 fleygi	derived	b.oj	v.tr: (cause to) fly (_a plane, drone, kite, etc._)	s: piloto, aviado, flugigo; v.tr: piloti, aviadi, flugigi	s: pilotaje; v.tr: pilotar, hacer volar				fley + -gi												TRUE	
@@ -8243,9 +8243,9 @@ istyareli	derived	t	adj: metaphoric, metaphorical, figurative; adv: metaphorical
 itehamdo	derived	t	adj: charged, accused	adj: akuzita; adv: akuzite	adj: acusado, imputado				iteham + -do												TRUE	
 itisli	derived	t	adj: inflammatory; adv: inflammatorily	adj: inflama; adv: inflame	adj: inflamatorio				itis + -li												TRUE	
 ixarado	derived	t	adj: signaled, indicated, signed	adj: signita, signalita, indikita; adv: signite, signalite, indikite	adj: señalado, indicado, marcado				ixara + -do												TRUE	
-ixgaludo	derived	t	adj: busy, occupied, taken; adv: busily	adj: okupita; adv: okupite	adj: ocupado; adv: afanosamente				ixgalu + -do		ixgalukal	ixgalupul									TRUE	
+ixgaludo	derived	t	adj: busy, occupied, taken; adv: busily	adj: okupita; adv: okupite	adj: ocupado; adv: afanosamente				ixgalu + -do		ixgalupul	ixgalupul									TRUE	
 ixgalukal	derived	t	adj: free, available, unoccupied	adj: senokupa; adv: senokupe	adj: libre, desocupado, disponible				ixgalu + -kal			ixgalupul									TRUE	
-ixgalupul	derived	t	adj: busy; adv: busily	adj: okupa; adv: okupe	adj: ocupado, ajetreado; adv: afanosamente				ixgalu + -pul		#REF!	ixgalukal									TRUE	
+ixgalupul	derived	t	adj: busy; adv: busily	adj: okupa; adv: okupe	adj: ocupado, ajetreado; adv: afanosamente				ixgalu + -pul		ixgaludo	ixgalukal									TRUE	
 ixikal	derived	t	adj: unconscious; adv: unconsciously	adj: senscia, senkonscia; adv: senscie, senkonscie	adj: inconsciente; adv: inconscientemente				ixi + -kal			ixipul									TRUE	
 ixipul	derived	t	adj: conscious, aware; adv: consciously	adj: konscia; adv: konscie	adj: consciente; adv: conscientemente				ixi + -pul			ixikal									TRUE	
 izindo	derived	t	adj: allowed, permitted	adj: permesita, rajtigita, lasita; adv: permesite, rajtigite, lasite	adj: permitido, autorizado				izin + -do			posizindo									TRUE	
@@ -10059,7 +10059,7 @@ metodelari	derived	b	n: methodology	s: metodaro					metode + lari												FAL
 maxkommarka	derived	b	n: greater-than sign, >	s: pliosigno, >		jumlemarka, simbolo			max + kom + marka												FALSE	
 minkommarka	derived	b	n: less-than sign, <	s: malpliosigno, <		jumlemarka, simbolo			min + kom + marka												FALSE	
 seminar	root	b	n: seminar	s: seminario		eskolya			Englisa (seminar), Fransesa (séminaire), Doycisa (Seminar), Niponsa (ゼミナール “zeminaru”), Koreasa (세미나 “semina”), Parsisa (سِمینار “seminar”), Rusisa (семинар “seminar”), Swahilisa (semina), Vyetnamsa (xêmina), Indonesisa (seminar), Turkisa (seminer)												FALSE	
-katalogo	root	b.oj	n: catalog(ue); v.tr: catalog(ue)	s: katalogo; v.tr: katalogi					Englisa (catalog), Espanisa (catálogo), Arabisa (كَتَالُوج “katalog”). Fransesa (catalogue), Doycisa (Katalog), Indonesisa (katalog), Niponsa (カタログ “katarogu”), Koreasa (카탈로그 “katallogu”), Parsisa (کاتالوگ “katalog”), Rusisa (каталог “katalog”), Swahilisa (katalogi), Turkisa (katalog)												FALSE	
+katalogo	root	b.oj	n: catalog(ue); v.tr: catalog(ue)	s: katalogo; v.tr: katalogi					Englisa (catalog), Espanisa (catálogo), Arabisa (كَتَالُوج “katalog”), Fransesa (catalogue), Doycisa (Katalog), Indonesisa (katalog), Niponsa (カタログ “katarogu”), Koreasa (카탈로그 “katallogu”), Parsisa (کاتالوگ “katalog”), Rusisa (каталог “katalog”), Swahilisa (katalogi), Turkisa (katalog)												FALSE	
 indekse	root	b.oj	n: index; v.tr: index	s: indekso; v.tr: indeksi					Englisa (index), Espanisa (índice), Putunhwa (引得 “inde”), Fransesa (index), Doycisa (Index), Indonesisa (indeks), Italisa (indice), Niponsa (インデックス “indekusu”), Portugalsa (índice), Rusisa (индекс “indeks”), Turkisa (endeks)												FALSE	
 xafelexi	derived	b	n: afterword, epilog(ue)	s: postparolo, prologo					xafe + lexi			lefelexi									FALSE	
 ewro	root	b	n: euro	s: eŭro		ekonomi			Englisa (euro), Fransesa (euro), Doycisa (Euro), Indonesisa (euro), Espanisa (euro), Turkisa (euro), Vyetnamsa (euro), Rusisa (евро “evro”)												FALSE	
@@ -10075,10 +10075,10 @@ davamedis	derived	b	n: pharmacy (science)	s: farmacio					dava + medis										
 davalogi	derived	b	n: pharmacology	s: farmakologio					dava + logi												FALSE	
 dokyalogi	derived	b	n: toxicology	s: venenscienco, toksikologio					dokya + logi												FALSE	
 hisisifa	derived	b	n: qualia, quale, quality of feeling	s: sentkvalito, kvalio		sofilogi			hisi + sifa												FALSE	
-ideylari	derived	b	n: ideology	s: idearo					idey + lari												FALSE	
-																					FALSE	
-																					FALSE	
-																					FALSE	
+ideylari	derived	b	n: ideology, body of ideas	s: idearo					idey + lari												FALSE	
+peluxe	root	b	n: plush, fluff; n (toy): plushy, stuffed toy	s: pluŝo, lanugo; s (ludilo): pluŝaĵo		materyal, yuxitul			English (plush, plushy), French (peluche), Espanisa (peluche), Doycisa (Plüsch, Plüsche), Turkisa (peluş), Parsisa (پولیشی “pulixi”), Italisa (peluscia)			exfiltro									FALSE	
+peluxesim	derived	b	adj: fluffy, plush-like	adj: pluŝeca, lanugeca, molpluŝa					peluxe + sim			infiltro									FALSE	
+peluxehewan	derived	b	n: stuffed animal, plushy (_loosely_)	s: pluŝaĵo					peluxe + hewan												FALSE	
 																					FALSE	
 																					FALSE	
 																					FALSE	
