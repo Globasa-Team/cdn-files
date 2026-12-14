@@ -86927,6 +86927,78 @@ corifilyen:
     - -fil
     - +
     - -yen
+corioko:
+  term: corioko
+  word class: b.oj
+  category: derived
+  trans:
+    eng:
+    - - 'v.tr: steal a glance'
+      - peep
+    epo:
+    - - 'v.tr: kaŝrigardi'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      v.tr:
+      - steal a glance
+      - peep
+    epo:
+      v.tr:
+      - kaŝrigardi
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - cori
+    - +
+    - oko
+coriore:
+  term: coriore
+  word class: b.oj
+  category: derived
+  trans:
+    eng:
+    - - 'v.tr: eavesdrop'
+    epo:
+    - - 'v.tr: kaŝaŭskulti'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      v.tr:
+      - eavesdrop
+    epo:
+      v.tr:
+      - kaŝaŭskulti
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - cori
+    - +
+    - ore
 coriyen:
   term: coriyen
   word class: b
@@ -127148,6 +127220,55 @@ dyer:
     natlang:
       Hindi: देर &ldquo;der&rdquo;
       Parsisa: دیر &ldquo;dir&rdquo;
+dyergi:
+  term: dyergi
+  word class: b.oj
+  category: derived
+  trans:
+    eng:
+    - - 'n: delay'
+      - postponement
+      - deferment
+    - - 'v.tr: delay'
+      - postpone
+      - defer
+    epo:
+    - - 's: malfruigo'
+    - - 'v.tr: malfruigi'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - delay
+      - postponement
+      - deferment
+      v.tr:
+      - delay
+      - postpone
+      - defer
+    epo:
+      s:
+      - malfruigo
+      v.tr:
+      - malfruigi
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - dyer
+    - +
+    - -gi
 dyernuru:
   term: dyernuru
   word class: b
@@ -149323,13 +149444,16 @@ exeskeleto:
     - eskeleto
 exfiltro:
   term: exfiltro
-  word class: b
+  word class: b.oj
   category: derived
   trans:
     eng:
     - - 'n: exfiltration'
-    - - 'v: exfiltrate'
-    epo: []
+    - - 'v.tr: exfiltrate'
+      - filter out
+    epo:
+    - - 's: elfiltrado'
+    - - 'v.tr: elfiltri'
     spa: []
     deu: []
     fra: []
@@ -149341,9 +149465,14 @@ exfiltro:
     eng:
       "n":
       - exfiltration
-      v:
+      v.tr:
       - exfiltrate
-    epo: []
+      - filter out
+    epo:
+      s:
+      - elfiltrado
+      v.tr:
+      - elfiltri
     spa: []
     deu: []
     fra: []
@@ -150172,6 +150301,49 @@ exkopi:
     - ex-
     - +
     - kopi
+exkrito:
+  term: exkrito
+  word class: b.oj
+  category: derived
+  trans:
+    eng:
+    - - 'n: decryption'
+    - - 'v.tr: decrypt'
+      - decipher
+    epo:
+    - - 's: malĉifrado'
+    - - 'v.tr: malĉifri'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - decryption
+      v.tr:
+      - decrypt
+      - decipher
+    epo:
+      s:
+      - malĉifrado
+      v.tr:
+      - malĉifri
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - ex-
+    - +
+    - krito
 exku:
   term: exku
   word class: b.oj
@@ -227665,13 +227837,15 @@ infer:
       Fransesa: inf&eacute;rieur
 infiltro:
   term: infiltro
-  word class: b
+  word class: b.oj
   category: derived
   trans:
     eng:
     - - 'n: infiltration'
-    - - 'v: infiltrate'
-    epo: []
+    - - 'v.tr: infiltrate'
+    epo:
+    - - 's: enfiltrado'
+    - - 'v.tr: enfiltri'
     spa: []
     deu: []
     fra: []
@@ -227683,9 +227857,13 @@ infiltro:
     eng:
       "n":
       - infiltration
-      v:
+      v.tr:
       - infiltrate
-    epo: []
+    epo:
+      s:
+      - enfiltrado
+      v.tr:
+      - enfiltri
     spa: []
     deu: []
     fra: []
@@ -230333,6 +230511,50 @@ inkopi:
     - in-
     - +
     - kopi
+inkrito:
+  term: inkrito
+  word class: b.oj
+  category: derived
+  trans:
+    eng:
+    - - 'n: encryption'
+    - - 'v.tr: encryption'
+    epo:
+    - - 's: ĉifrado'
+    - - 'v.tr: cifri'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - encryption
+      v.tr:
+      - encryption
+    epo:
+      s:
+      - ĉifrado
+      v.tr:
+      - cifri
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - in-
+    - +
+    - krito
+    natlang similar:
+      Englisa: encrypt
+      Espanisa: encriptar
 inku:
   term: inku
   word class: b
@@ -232776,6 +232998,47 @@ intregalaksili:
     - galaksi
     - +
     - -li
+intreikaw:
+  term: intreikaw
+  word class: b.oj
+  category: derived
+  trans:
+    eng:
+    - - 'n: interdependence'
+    - - 'v.tr: be interdependent (with)'
+    epo:
+    - - 's: interdependeco'
+    - - 'v.tr: interdependi'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - interdependence
+      v.tr:
+      - be interdependent (with)
+    epo:
+      s:
+      - interdependeco
+      v.tr:
+      - interdependi
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - intre-
+    - +
+    - ikaw
 intrekrasitimli:
   term: intrekrasitimli
   word class: t
@@ -240329,6 +240592,53 @@ jaldi:
   etymology:
     natlang:
       Hindi: जल्दी &ldquo;jaldi&rdquo;
+jaldigi:
+  term: jaldigi
+  word class: b.oj
+  category: derived
+  trans:
+    eng:
+    - - 'n: expediting'
+    - - 'v.tr: expedite'
+      - bring forward
+      - advance
+      - prepone
+    epo:
+    - - 's: fruigo'
+    - - 'v.tr: fruigi'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - expediting
+      v.tr:
+      - expedite
+      - bring forward
+      - advance
+      - prepone
+    epo:
+      s:
+      - fruigo
+      v.tr:
+      - fruigi
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - jaldi
+    - +
+    - -gi
 jale:
   term: jale
   word class: par
@@ -273398,6 +273708,45 @@ ke:
       Hindi: कौन &ldquo;kon&rdquo;
       Parsisa: که &ldquo;ke&rdquo;
       Rusisa: какой &ldquo;kakoy&rdquo;
+ke_haberi:
+  term: ke haberi
+  word class: il
+  category: phrase
+  trans:
+    eng:
+    - - 'interj: what''s new'
+      - how's it (been) (going)
+      - what's up
+    epo:
+    - - 'interj: kio okazas'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      interj:
+      - what's new
+      - how's it (been) (going)
+      - what's up
+    epo:
+      interj:
+      - kio okazas
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - ke
+    - ','
+    - haberi
 kebabu:
   term: kebabu
   word class: b
@@ -297307,6 +297656,128 @@ kristosaluba:
     - kristo
     - +
     - saluba
+krito:
+  term: krito
+  word class: b.oj
+  category: root
+  trans:
+    eng:
+    - - 'n: cypher'
+      - cryptographic transformation
+    - - 'v.tr: cryptographically transform'
+    epo:
+    - - 's: ĉifro'
+      - ĉifra transformo
+    - - 'v.tr: ĉifre transformi'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - cypher
+      - cryptographic transformation
+      v.tr:
+      - cryptographically transform
+    epo:
+      s:
+      - ĉifro
+      - ĉifra transformo
+      v.tr:
+      - ĉifre transformi
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    natlang:
+      Doycisa: Kryptographie
+      Englisa: cryptography
+      Espanisa: criptograf&iacute;a
+      Fransesa: cryptographie
+      Indonesisa: kriptografi
+      Italisa: crittografia
+      Swahilisa: kriptografia
+      Turkisa: kriptografi
+kritografi:
+  term: kritografi
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: cryptography'
+    epo:
+    - - 's: ĉifriko'
+      - kriptografio
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - cryptography
+    epo:
+      s:
+      - ĉifriko
+      - kriptografio
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - krito
+    - +
+    - grafi
+kritopesa:
+  term: kritopesa
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: cryptocurrency'
+    epo:
+    - - 's: ĉifrovaluto'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - cryptocurrency
+    epo:
+      s:
+      - ĉifrovaluto
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - krito
+    - +
+    - pesa
 kroa:
   term: kroa
   word class: b
@@ -417090,7 +417561,7 @@ peluxehewan:
   trans:
     eng:
     - - 'n: stuffed animal'
-      - plushy (<em>loosely</em>)
+      - plushy
     epo:
     - - 's: pluŝaĵo'
     spa: []
@@ -417104,7 +417575,7 @@ peluxehewan:
     eng:
       "n":
       - stuffed animal
-      - plushy (<em>loosely</em>)
+      - plushy
     epo:
       s:
       - pluŝaĵo
@@ -485967,6 +486438,92 @@ soho:
       Koreasa: 상호 &ldquo;sangho&rdquo;
       Niponsa: 相互 &ldquo;sogo&rdquo;
       Putunhwa: 相互 &ldquo;xyanghu&rdquo;
+sohoikaw:
+  term: sohoikaw
+  word class: b.oj
+  category: derived
+  trans:
+    eng:
+    - - 'n: codependence'
+      - codependency
+    - - 'v.tr: be codependent (on)'
+    epo:
+    - - 's: kundependeco'
+    - - 'v.tr: kundependi'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - codependence
+      - codependency
+      v.tr:
+      - be codependent (on)
+    epo:
+      s:
+      - kundependeco
+      v.tr:
+      - kundependi
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - soho
+    - +
+    - ikaw
+sohoikawne:
+  term: sohoikawne
+  word class: t
+  category: derived
+  trans:
+    eng:
+    - - 'adj: codependent'
+    - - 'adv: codependent'
+    epo:
+    - - 'adj: kundependa'
+    - - 'adv: kundepende'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      adj:
+      - codependent
+      adv:
+      - codependent
+    epo:
+      adj:
+      - kundependa
+      adv:
+      - kundepende
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - soho
+    - +
+    - ikaw
+    - +
+    - -ne
 sohokoberi:
   term: sohokoberi
   word class: b.oj
@@ -521666,6 +522223,47 @@ tonpresyon:
     - ton-
     - +
     - presyon
+tonsonzay:
+  term: tonsonzay
+  word class: b.oj
+  category: derived
+  trans:
+    eng:
+    - - 'n: coexistence'
+    - - 'v.tr: coexist (with)'
+    epo:
+    - - 's: kunekzisteco'
+    - - 'v.tr: kunekzisti'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - coexistence
+      v.tr:
+      - coexist (with)
+    epo:
+      s:
+      - kunekzisteco
+      v.tr:
+      - kunekzisti
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - ton-
+    - +
+    - sonzay
 tontexto:
   term: tontexto
   word class: b
@@ -554307,6 +554905,41 @@ xansebur:
     - xanse
     - +
     - -bur
+xanseore:
+  term: xanseore
+  word class: b.oj
+  category: derived
+  trans:
+    eng:
+    - - 'v.tr: overhear'
+    epo:
+    - - 'v.tr: hazarde aŭdi'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      v.tr:
+      - overhear
+    epo:
+      v.tr:
+      - hazarde aŭdi
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - xanse
+    - +
+    - ore
 xansia:
   term: xansia
   word class: b
