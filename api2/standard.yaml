@@ -127220,6 +127220,41 @@ dyer:
     natlang:
       Hindi: देर &ldquo;der&rdquo;
       Parsisa: دیر &ldquo;dir&rdquo;
+dyercu:
+  term: dyercu
+  word class: b.nenoj
+  category: derived
+  trans:
+    eng:
+    - - 'v.intr: get delayed'
+    epo:
+    - - 'v.ntr: malfruiĝi'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      v.intr:
+      - get delayed
+    epo:
+      v.ntr:
+      - malfruiĝi
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - dyer
+    - +
+    - -cu
 dyergi:
   term: dyergi
   word class: b.oj
@@ -230521,7 +230556,7 @@ inkrito:
     - - 'v.tr: encryption'
     epo:
     - - 's: ĉifrado'
-    - - 'v.tr: cifri'
+    - - 'v.tr: ĉifri'
     spa: []
     deu: []
     fra: []
@@ -230539,7 +230574,7 @@ inkrito:
       s:
       - ĉifrado
       v.tr:
-      - cifri
+      - ĉifri
     spa: []
     deu: []
     fra: []
@@ -297706,6 +297741,49 @@ krito:
       Italisa: crittografia
       Swahilisa: kriptografia
       Turkisa: kriptografi
+kritoanalisi:
+  term: kritoanalisi
+  word class: b.oj
+  category: derived
+  trans:
+    eng:
+    - - 'n: cryptanalysis'
+    - - 'v.tr: cryptanalyze'
+      - cryptanalyse
+    epo:
+    - - 's: ĉifranalizo'
+    - - 'v.tr: ĉifranalizi'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - cryptanalysis
+      v.tr:
+      - cryptanalyze
+      - cryptanalyse
+    epo:
+      s:
+      - ĉifranalizo
+      v.tr:
+      - ĉifranalizi
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - krito
+    - +
+    - analisi
 kritografi:
   term: kritografi
   word class: b
@@ -396520,7 +396598,7 @@ ogar:
   etymology:
     natlang:
       Espanisa: hogar
-      Hindi: घर &ldquo;gar&rdquo;
+      Hindi: आगार &ldquo;agar&rdquo;, घर &ldquo;gar&rdquo;
 ogardom:
   term: ogardom
   word class: b
