@@ -7815,11 +7815,6 @@ cungwoyen:
   class: su n
   category: proper word
   translation: 'prop n: Chinese'
-cungwoziter:
-  term: cungwoziter
-  class: b
-  category: derived
-  translation: 'n: qin, guqin'
 curuko:
   term: curuko
   class: b.oro
@@ -9943,6 +9938,11 @@ diskriminado:
   class: t
   category: derived
   translation: 'adj: discriminated'
+diskurso:
+  term: diskurso
+  class: b.nenoj
+  category: root
+  translation: 'n: discourse, treatise: v.intr: engage in discourse'
 diskusi:
   term: diskusi
   class: b.oj
@@ -10612,16 +10612,6 @@ duagon:
   class: b
   category: derived
   translation: 'n: digon'
-duajensifil:
-  term: duajensifil
-  class: t
-  category: derived
-  translation: 'adj: bisexual; adv: bisexually'
-duajensifilya:
-  term: duajensifilya
-  class: b
-  category: derived
-  translation: 'n: bisexuality'
 dualabyali:
   term: dualabyali
   class: t
@@ -13238,6 +13228,11 @@ exkudoste:
   class: b
   category: derived
   translation: 'n: (romantic) partner, boyfriend, girlfriend'
+exkuli:
+  term: exkuli
+  class: t
+  category: derived
+  translation: 'adj: romantic; adv: romantically'
 exkune:
   term: exkune
   class: t
@@ -13686,6 +13681,16 @@ faydado:
   class: t
   category: derived
   translation: 'adj: benefited, benefitted'
+faydaismo:
+  term: faydaismo
+  class: b
+  category: derived
+  translation: 'n: utilitarianism'
+faydaismoli:
+  term: faydaismoli
+  class: t
+  category: derived
+  translation: 'adj: utilitarian (<em>pertaining to utilitarianism</em>)'
 faydayen:
   term: faydayen
   class: b
@@ -21983,7 +21988,8 @@ jinji:
   term: jinji
   class: t
   category: root
-  translation: 'adj: straight, direct; adv: straight, directly'
+  translation: 'adj: straight, direct, live (<em>stream</em>); adv: straight, directly,
+    live'
 jinjiantru:
   term: jinjiantru
   class: b
@@ -24648,6 +24654,16 @@ kingem:
   class: b.oj
   category: root
   translation: 'n: experience; v.tr: experience'
+kingemismo:
+  term: kingemismo
+  class: b
+  category: derived
+  translation: 'n: empiricism'
+kingemli:
+  term: kingemli
+  class: t
+  category: derived
+  translation: 'adj: experiential, empirical; adv: experientially, empirically'
 kinmyetu:
   term: kinmyetu
   class: b.oj
@@ -25360,6 +25376,16 @@ kompara:
   class: b.oj
   category: root
   translation: 'n: comparison; v.tr: compare'
+komparagrupo:
+  term: komparagrupo
+  class: b
+  category: derived
+  translation: 'n: control group'
+komparali:
+  term: komparali
+  class: t
+  category: derived
+  translation: 'adj: comparative, control; adv: comparatively'
 kompasu:
   term: kompasu
   class: b
@@ -25778,6 +25804,11 @@ koreayen:
   class: su n
   category: proper word
   translation: 'prop n: Korean (person)'
+koreaziter:
+  term: koreaziter
+  class: b
+  category: derived
+  translation: 'n: geomungo, hyeongeum'
 koridor:
   term: koridor
   class: b
@@ -30682,6 +30713,11 @@ melikonkure:
   class: b
   category: derived
   translation: 'n: (beauty) pageant, beauty contest'
+melilogi:
+  term: melilogi
+  class: b
+  category: derived
+  translation: 'n: aesthetics'
 meliya:
   term: meliya
   class: b
@@ -32986,6 +33022,11 @@ namegi:
   class: b.oj
   category: derived
   translation: 'n: naming; v.tr: name (<em>give name</em>), call'
+nameismo:
+  term: nameismo
+  class: b
+  category: derived
+  translation: 'n: nominalism'
 namekal:
   term: namekal
   class: t
@@ -34047,6 +34088,16 @@ nilete:
   class: 'tabel: pn'
   category: derived
   translation: 'pron (animate): none of them'
+niljensifil:
+  term: niljensifil
+  class: t
+  category: derived
+  translation: 'adj: asexual; adv: asexually'
+niljensifilya:
+  term: niljensifilya
+  class: b
+  category: derived
+  translation: 'n: asexuality'
 nilkwanti:
   term: nilkwanti
   class: 'tabel: d'
@@ -34879,6 +34930,11 @@ ofresulta:
   class: b
   category: derived
   translation: 'n: consequence'
+ofresultaismo:
+  term: ofresultaismo
+  class: b
+  category: derived
+  translation: 'n: consequentialism'
 ofsabe:
   term: ofsabe
   class: b
@@ -34938,7 +34994,7 @@ ogarfilyen:
 ogargami:
   term: ogargami
   class: b
-  category: root
+  category: derived
   translation: 'n: housewife, househusband, housespouse'
 ogarhewan:
   term: ogarhewan
@@ -35563,6 +35619,21 @@ oro:
   class: m
   category: root
   translation: 'adv: either'
+orohantafil:
+  term: orohantafil
+  class: t
+  category: derived
+  translation: 'adj: ambidextrous'
+orojensifil:
+  term: orojensifil
+  class: t
+  category: derived
+  translation: 'adj: bisexual; adv: bisexually'
+orojensifilya:
+  term: orojensifilya
+  class: b
+  category: derived
+  translation: 'n: bisexuality'
 oroojetoli:
   term: oroojetoli
   class: t
@@ -38611,11 +38682,26 @@ pratika:
   class: b.oj
   category: root
   translation: 'n: practice; v.tr: (put into) practice'
+pratikaismo:
+  term: pratikaismo
+  class: b
+  category: derived
+  translation: 'n: pragmatism'
+pratikakal:
+  term: pratikakal
+  class: t
+  category: derived
+  translation: 'adj: impractical, non-functional, nonutilitarian'
 pratikali:
   term: pratikali
   class: t
   category: derived
   translation: 'adj: practical; adv: practically'
+pratikapul:
+  term: pratikapul
+  class: t
+  category: derived
+  translation: 'adj: practical, pragmatic, functional, utilitarian'
 pre-:
   term: pre-
   class: lfik
@@ -39381,6 +39467,11 @@ rasona:
   class: b.oj
   category: root
   translation: 'n: reason (<em>logical thought</em>), reasoning; v.tr: reason'
+rasonaismo:
+  term: rasonaismo
+  class: b
+  category: derived
+  translation: 'n: rationalism'
 rasonali:
   term: rasonali
   class: t
@@ -41584,7 +41675,7 @@ seksomalfilya:
 seksoorgano:
   term: seksoorgano
   class: b
-  category: root
+  category: derived
   translation: 'n: genitals, genitalia, sex organ'
 seksoparti:
   term: seksoparti
@@ -43908,6 +43999,11 @@ susu:
   class: b.oj
   category: root
   translation: 'n: suck; v.tr: suck'
+susutora:
+  term: susutora
+  class: b
+  category: derived
+  translation: 'n: vacuum (cleaner)'
 sutun:
   term: sutun
   class: b
@@ -47822,6 +47918,11 @@ volti:
   class: b
   category: root
   translation: 'n: volt, <em>V</em>'
+voltije:
+  term: voltije
+  class: b
+  category: derived
+  translation: 'n: voltage'
 voluntir:
   term: voluntir
   class: b.nenoj

@@ -89371,43 +89371,6 @@ cungwoyen:
     - cungwo
     - +
     - -yen
-cungwoziter:
-  term: cungwoziter
-  word class: b
-  category: derived
-  trans:
-    eng:
-    - - 'n: qin'
-      - guqin
-    epo:
-    - - 's: guĉino'
-    spa: []
-    deu: []
-    fra: []
-    rus: []
-    zho: []
-    hin: []
-    ara: []
-  trans_v2:
-    eng:
-      "n":
-      - qin
-      - guqin
-    epo:
-      s:
-      - guĉino
-    spa: []
-    deu: []
-    fra: []
-    rus: []
-    zho: []
-    hin: []
-    ara: []
-  etymology:
-    derived:
-    - cungwo
-    - +
-    - ziter
 curuko:
   term: curuko
   word class: b.oro
@@ -112900,6 +112863,54 @@ diskriminado:
     - diskrimina
     - +
     - -do
+diskurso:
+  term: diskurso
+  word class: b.nenoj
+  category: root
+  trans:
+    eng:
+    - - 'n: discourse'
+      - 'treatise: v.intr: engage in discourse'
+    epo:
+    - - 's: diskurso'
+    - - 'v.ntr: engaĝiĝi en diskurso'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      'treatise: v.intr':
+      - discourse
+      - engage in discourse
+    epo:
+      s:
+      - diskurso
+      v.ntr:
+      - engaĝiĝi en diskurso
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    natlang:
+      Doycisa: Diskurs
+      Englisa: discourse
+      Espanisa: discurso
+      Fransesa: discours
+      Indonesisa: diskursus
+      Koreasa: 디스코스 &ldquo;disukosu&rdquo;
+      Niponsa: ディスコース &ldquo;disukosu&rdquo;, ディスクール &ldquo;disukuru&rdquo;
+      Parsisa: دیسکورس &ldquo;diskors&rdquo;
+      Pilipinasa: diskurso
+      Rusisa: дискурс &ldquo;diskurs&rdquo;
+      Turkisa: diskur
 diskusi:
   term: diskusi
   word class: b.oj
@@ -120497,124 +120508,6 @@ duagon:
     - dua
     - +
     - -gon
-duajensifil:
-  term: duajensifil
-  word class: t
-  category: derived
-  trans:
-    eng:
-    - - 'adj: bisexual'
-    - - 'adv: bisexually'
-    epo:
-    - - 'adj: ambaŭseksema'
-    - - 'adv: ambaŭsekseme'
-    spa:
-    - - 'adj: bisexual'
-    deu:
-    - - bisexuell
-    fra:
-    - - bisexuel
-    rus:
-    - - бисексуальный
-    zho:
-    - - 双性恋的
-    hin: []
-    ara: []
-  trans_v2:
-    eng:
-      adj:
-      - bisexual
-      adv:
-      - bisexually
-    epo:
-      adj:
-      - ambaŭseksema
-      adv:
-      - ambaŭsekseme
-    spa:
-      adj:
-      - bisexual
-    deu:
-      "":
-      - bisexuell
-    fra:
-      "":
-      - bisexuel
-    rus:
-      "":
-      - бисексуальный
-    zho:
-      "":
-      - 双性恋的
-    hin: []
-    ara: []
-  etymology:
-    derived:
-    - dua
-    - +
-    - jensi
-    - +
-    - -fil
-duajensifilya:
-  term: duajensifilya
-  word class: b
-  category: derived
-  trans:
-    eng:
-    - - 'n: bisexuality'
-    epo:
-    - - 's: ambaŭseksemo'
-    spa:
-    - - 's: bisexualidad'
-    deu:
-    - - 'S: Bisexualität'
-    fra:
-    - - 'n: bisexualité'
-    rus:
-    - - 'сущ: бисексуальность'
-    zho:
-    - - '名: 双性恋'
-    hin:
-    - - 'सं: उभयलिंगी कामुकता'
-    ara:
-    - - 'اسم: اِزْدِوَاجِيَّة الجِنْسِيَّة، مُثْلِيَّة مُزْدَوَجَة'
-  trans_v2:
-    eng:
-      "n":
-      - bisexuality
-    epo:
-      s:
-      - ambaŭseksemo
-    spa:
-      s:
-      - bisexualidad
-    deu:
-      S:
-      - Bisexualität
-    fra:
-      "n":
-      - bisexualité
-    rus:
-      сущ:
-      - бисексуальность
-    zho:
-      名:
-      - 双性恋
-    hin:
-      सं:
-      - उभयलिंगी कामुकता
-    ara:
-      اسم:
-      - اِزْدِوَاجِيَّة الجِنْسِيَّة، مُثْلِيَّة مُزْدَوَجَة
-  etymology:
-    derived:
-    - dua
-    - +
-    - jensi
-    - +
-    - -fil
-    - +
-    - -ya
 dualabyali:
   term: dualabyali
   word class: t
@@ -150681,6 +150574,47 @@ exkudoste:
     - exku
     - +
     - doste
+exkuli:
+  term: exkuli
+  word class: t
+  category: derived
+  trans:
+    eng:
+    - - 'adj: romantic'
+    - - 'adv: romantically'
+    epo:
+    - - 'adj: romantika'
+    - - 'adv: romantike'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      adj:
+      - romantic
+      adv:
+      - romantically
+    epo:
+      adj:
+      - romantika
+      adv:
+      - romantike
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - exku
+    - +
+    - -li
 exkune:
   term: exkune
   word class: t
@@ -155926,6 +155860,78 @@ faydado:
     - fayda
     - +
     - -do
+faydaismo:
+  term: faydaismo
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: utilitarianism'
+    epo:
+    - - 's: utilismo'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - utilitarianism
+    epo:
+      s:
+      - utilismo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - fayda
+    - +
+    - -ismo
+faydaismoli:
+  term: faydaismoli
+  word class: t
+  category: derived
+  trans:
+    eng:
+    - - 'adj: utilitarian (<em>pertaining to utilitarianism</em>)'
+    epo:
+    - - 'adj: utilisma'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      adj:
+      - utilitarian (<em>pertaining to utilitarianism</em>)
+    epo:
+      adj:
+      - utilisma
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - fayda
+    - +
+    - -ismo
+    - +
+    - -li
 faydayen:
   term: faydayen
   word class: b
@@ -248260,8 +248266,10 @@ jinji:
     eng:
     - - 'adj: straight'
       - direct
+      - live (<em>stream</em>)
     - - 'adv: straight'
       - directly
+      - live
     epo:
     - - 'adj: rekta'
     - - 'adv: rekte'
@@ -248270,6 +248278,7 @@ jinji:
       - directo
     - - 'adv: directamente'
       - en línea recta
+      - en directo
     deu: []
     fra: []
     rus: []
@@ -248281,9 +248290,11 @@ jinji:
       adj:
       - straight
       - direct
+      - live (<em>stream</em>)
       adv:
       - straight
       - directly
+      - live
     epo:
       adj:
       - rekta
@@ -248296,6 +248307,7 @@ jinji:
       adv:
       - directamente
       - en línea recta
+      - en directo
     deu: []
     fra: []
     rus: []
@@ -263460,7 +263472,7 @@ kanca:
     - - 's: vidrio'
       - cristal
     deu:
-    - - 'S: GlaS (<em>Material</em>)'
+    - - 'S: Glas (<em>Material</em>)'
     fra:
     - - 'n: verre (<em>matériau</em>)'
     rus:
@@ -263484,7 +263496,7 @@ kanca:
       - cristal
     deu:
       S:
-      - GlaS (<em>Material</em>)
+      - Glas (<em>Material</em>)
     fra:
       "n":
       - verre (<em>matériau</em>)
@@ -278795,6 +278807,90 @@ kingem:
       Niponsa: 経験 &ldquo;keken&rdquo;
       Putunhwa: 经验 &ldquo;jing yen&rdquo;
       Vyetnamsa: kinh nghiệm &ldquo;kin ngiem&rdquo;
+kingemismo:
+  term: kingemismo
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: empiricism'
+    epo:
+    - - 's: empiriismo'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - empiricism
+    epo:
+      s:
+      - empiriismo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - kingem
+    - +
+    - -ismo
+kingemli:
+  term: kingemli
+  word class: t
+  category: derived
+  trans:
+    eng:
+    - - 'adj: experiential'
+      - empirical
+    - - 'adv: experientially'
+      - empirically
+    epo:
+    - - 'adj: sperta'
+      - empiria
+    - - 'adv: sperte'
+      - empirie
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      adj:
+      - experiential
+      - empirical
+      adv:
+      - experientially
+      - empirically
+    epo:
+      adj:
+      - sperta
+      - empiria
+      adv:
+      - sperte
+      - empirie
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - kingem
+    - +
+    - -li
 kinmyetu:
   term: kinmyetu
   word class: b.oj
@@ -286850,6 +286946,86 @@ kompara:
       Espanisa: comparaci&oacute;n, comparar
       Fransesa: comparer
       Swerisa: komparera
+komparagrupo:
+  term: komparagrupo
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: control group'
+    epo:
+    - - 's: kontrolgrupo'
+      - kompar(ata )grupo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - control group
+    epo:
+      s:
+      - kontrolgrupo
+      - kompar(ata )grupo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - kompara
+    - +
+    - grupo
+komparali:
+  term: komparali
+  word class: t
+  category: derived
+  trans:
+    eng:
+    - - 'adj: comparative'
+      - control
+    - - 'adv: comparatively'
+    epo:
+    - - 'adj: kompara'
+    - - 'adv: kompare'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      adj:
+      - comparative
+      - control
+      adv:
+      - comparatively
+    epo:
+      adj:
+      - kompara
+      adv:
+      - kompare
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - kompara
+    - +
+    - -li
 kompasu:
   term: kompasu
   word class: b
@@ -291885,6 +292061,45 @@ koreayen:
     - korea
     - +
     - -yen
+koreaziter:
+  term: koreaziter
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: geomungo'
+      - hyeongeum
+    epo:
+    - - 's: gomungo'
+      - korea citro
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - geomungo
+      - hyeongeum
+    epo:
+      s:
+      - gomungo
+      - korea citro
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - cungwo
+    - +
+    - ziter
 koridor:
   term: koridor
   word class: b
@@ -349278,6 +349493,41 @@ melikonkure:
     - meli
     - +
     - konkure
+melilogi:
+  term: melilogi
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: aesthetics'
+    epo:
+    - - 's: estetiko'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - aesthetics
+    epo:
+      s:
+      - estetiko
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - meli
+    - +
+    - logi
 meliya:
   term: meliya
   word class: b
@@ -375436,6 +375686,41 @@ namegi:
     - name
     - +
     - -gi
+nameismo:
+  term: nameismo
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: nominalism'
+    epo:
+    - - 's: nominalismo'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - nominalism
+    epo:
+      s:
+      - nominalismo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - name
+    - +
+    - -ismo
 namekal:
   term: namekal
   word class: t
@@ -387201,6 +387486,97 @@ nilete:
     - nil
     - +
     - ete
+niljensifil:
+  term: niljensifil
+  word class: t
+  category: derived
+  trans:
+    eng:
+    - - 'adj: asexual'
+    - - 'adv: asexually'
+    epo:
+    - - 's: neniuseksema'
+      - neniseksema
+      - aseksema
+      - senseksema
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      adj:
+      - asexual
+      adv:
+      - asexually
+    epo:
+      s:
+      - neniuseksema
+      - neniseksema
+      - aseksema
+      - senseksema
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - nil-
+    - +
+    - jensi
+    - +
+    - -fil
+niljensifilya:
+  term: niljensifilya
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: asexuality'
+    epo:
+    - - 's: neniuseksemo'
+      - neniseksemo
+      - aseksemo
+      - senseksemo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - asexuality
+    epo:
+      s:
+      - neniuseksemo
+      - neniseksemo
+      - aseksemo
+      - senseksemo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - nil-
+    - +
+    - jensi
+    - +
+    - -fil
+    - +
+    - -ya
 nilkwanti:
   term: nilkwanti
   word class: 'tabel: d'
@@ -388592,6 +388968,8 @@ niponziter:
     - nipon
     - +
     - ziter
+    natlang similar:
+      Putunhwa: 日本筝
 nirvana:
   term: nirvana
   word class: b
@@ -396307,6 +396685,43 @@ ofresulta:
     - of-
     - +
     - resulta
+ofresultaismo:
+  term: ofresultaismo
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: consequentialism'
+    epo:
+    - - 's: konsekvencismo'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - consequentialism
+    epo:
+      s:
+      - konsekvencismo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - of-
+    - +
+    - resulta
+    - +
+    - -ismo
 ofsabe:
   term: ofsabe
   word class: b
@@ -397005,7 +397420,7 @@ ogarfilyen:
 ogargami:
   term: ogargami
   word class: b
-  category: root
+  category: derived
   trans:
     eng:
     - - 'n: housewife'
@@ -403976,6 +404391,164 @@ oro:
   etymology:
     am oko:
       or: or
+orohantafil:
+  term: orohantafil
+  word class: t
+  category: derived
+  trans:
+    eng:
+    - - 'adj: ambidextrous'
+    epo:
+    - - 'adj: ambaŭmana (preferante ambaŭan manon)'
+    - - 'adv: ambaŭmane'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      adj:
+      - ambidextrous
+    epo:
+      adj:
+      - ambaŭmana (preferante ambaŭan manon)
+      adv:
+      - ambaŭmane
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - oro
+    - +
+    - hanta
+    - +
+    - -fil
+orojensifil:
+  term: orojensifil
+  word class: t
+  category: derived
+  trans:
+    eng:
+    - - 'adj: bisexual'
+    - - 'adv: bisexually'
+    epo:
+    - - 'adj: ambaŭseksema'
+    - - 'adv: ambaŭsekseme'
+    spa:
+    - - 'adj: bisexual'
+    deu:
+    - - bisexuell
+    fra:
+    - - bisexuel
+    rus:
+    - - бисексуальный
+    zho:
+    - - 双性恋的
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      adj:
+      - bisexual
+      adv:
+      - bisexually
+    epo:
+      adj:
+      - ambaŭseksema
+      adv:
+      - ambaŭsekseme
+    spa:
+      adj:
+      - bisexual
+    deu:
+      "":
+      - bisexuell
+    fra:
+      "":
+      - bisexuel
+    rus:
+      "":
+      - бисексуальный
+    zho:
+      "":
+      - 双性恋的
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - oro
+    - +
+    - jensi
+    - +
+    - -fil
+orojensifilya:
+  term: orojensifilya
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: bisexuality'
+    epo:
+    - - 's: ambaŭseksemo'
+    spa:
+    - - 's: bisexualidad'
+    deu:
+    - - 'S: Bisexualität'
+    fra:
+    - - 'n: bisexualité'
+    rus:
+    - - 'сущ: бисексуальность'
+    zho:
+    - - '名: 双性恋'
+    hin:
+    - - 'सं: उभयलिंगी कामुकता'
+    ara:
+    - - 'اسم: اِزْدِوَاجِيَّة الجِنْسِيَّة، مُثْلِيَّة مُزْدَوَجَة'
+  trans_v2:
+    eng:
+      "n":
+      - bisexuality
+    epo:
+      s:
+      - ambaŭseksemo
+    spa:
+      s:
+      - bisexualidad
+    deu:
+      S:
+      - Bisexualität
+    fra:
+      "n":
+      - bisexualité
+    rus:
+      сущ:
+      - бисексуальность
+    zho:
+      名:
+      - 双性恋
+    hin:
+      सं:
+      - उभयलिंगी कामुकता
+    ara:
+      اسم:
+      - اِزْدِوَاجِيَّة الجِنْسِيَّة، مُثْلِيَّة مُزْدَوَجَة
+  etymology:
+    derived:
+    - oro
+    - +
+    - jensi
+    - +
+    - -fil
+    - +
+    - -ya
 oroojetoli:
   term: oroojetoli
   word class: t
@@ -426604,6 +427177,7 @@ plaka:
     - - 'n: plako'
       - plato
       - ŝildo
+    - - 'v.tr: plaki'
     spa: []
     deu: []
     fra:
@@ -426626,6 +427200,8 @@ plaka:
       - plako
       - plato
       - ŝildo
+      v.tr:
+      - plaki
     spa: []
     deu: []
     fra:
@@ -438614,6 +439190,80 @@ pratika:
       Portugalsa: pr&aacute;tica
       Rusisa: практика &ldquo;praktika&rdquo;
       Turkisa: pratik
+pratikaismo:
+  term: pratikaismo
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: pragmatism'
+    epo:
+    - - 's: pragmatismo'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - pragmatism
+    epo:
+      s:
+      - pragmatismo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - pratika
+    - +
+    - -ismo
+pratikakal:
+  term: pratikakal
+  word class: t
+  category: derived
+  trans:
+    eng:
+    - - 'adj: impractical'
+      - non-functional
+      - nonutilitarian
+    epo:
+    - - 'adj: nepraktika'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      adj:
+      - impractical
+      - non-functional
+      - nonutilitarian
+    epo:
+      adj:
+      - nepraktika
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - pratika
+    - +
+    - -kal
 pratikali:
   term: pratikali
   word class: t
@@ -438661,6 +439311,51 @@ pratikali:
     - pratika
     - +
     - -li
+pratikapul:
+  term: pratikapul
+  word class: t
+  category: derived
+  trans:
+    eng:
+    - - 'adj: practical'
+      - pragmatic
+      - functional
+      - utilitarian
+    epo:
+    - - 'adj: praktika'
+      - taŭga
+      - laŭcela
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      adj:
+      - practical
+      - pragmatic
+      - functional
+      - utilitarian
+    epo:
+      adj:
+      - praktika
+      - taŭga
+      - laŭcela
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - pratika
+    - +
+    - -pul
 pre-:
   term: pre-
   word class: lfik
@@ -447803,6 +448498,43 @@ rasona:
       Indonesisa: rasional
       Rusisa: рациональный &ldquo;ratsionalniy&rdquo;, разум &ldquo;razum&rdquo;
       Turkisa: rasyonel
+rasonaismo:
+  term: rasonaismo
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: rationalism'
+    epo:
+    - - 's: raciismo'
+      - racionalismo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - rationalism
+    epo:
+      s:
+      - raciismo
+      - racionalismo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - rasona
+    - +
+    - -ismo
 rasonali:
   term: rasonali
   word class: t
@@ -472858,7 +473590,7 @@ seksomalfilya:
 seksoorgano:
   term: seksoorgano
   word class: b
-  category: root
+  category: derived
   trans:
     eng:
     - - 'n: genitals'
@@ -498485,6 +499217,41 @@ susu:
       Pilipinasa: susuin
       Putunhwa: 吸吮 &ldquo;xi xwen&rdquo;
       Rusisa: сосать &ldquo;sosat&rdquo;
+susutora:
+  term: susutora
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: vacuum (cleaner)'
+    epo:
+    - - 's: polvosuĉilo'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - vacuum (cleaner)
+    epo:
+      s:
+      - polvosuĉilo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - susu
+    - +
+    - tora
 sutun:
   term: sutun
   word class: b
@@ -543772,6 +544539,41 @@ volti:
       Telugusa: వోల్టు &ldquo;voltu&rdquo;
       Turkisa: volt
       Vyetnamsa: v&ocirc;n, volt
+voltije:
+  term: voltije
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: voltage'
+    epo:
+    - - 's: tensio'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - voltage
+    epo:
+      s:
+      - tensio
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - volti
+    - +
+    - -je
 voluntir:
   term: voluntir
   word class: b.nenoj
