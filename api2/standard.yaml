@@ -5524,6 +5524,45 @@ adhesine:
     - adhesi
     - +
     - -ne
+adhesinota:
+  term: adhesinota
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: post-it note'
+      - sticky note
+    epo:
+    - - 's: glunoto'
+      - gluslipo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - post-it note
+      - sticky note
+    epo:
+      s:
+      - glunoto
+      - gluslipo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - adhesi
+    - +
+    - nota
 adhesixey:
   term: adhesixey
   word class: b
@@ -60580,13 +60619,13 @@ bloke:
   trans:
     eng:
     - - 'n: block (<em>approximately cuboid or rectangular object</em>)'
-    - - 'n: (city) block'
+    - - 'n (city): block'
     epo:
     - - 's: bloko'
-    - - 's: dombloko'
+    - - 's (urbo): dombloko'
     spa:
     - - 's: bloque'
-    - - 's: cuadra'
+    - - 's (ciudad): cuadra'
       - manzana
     deu:
     - - 'S: Block'
@@ -60607,12 +60646,18 @@ bloke:
   trans_v2:
     eng:
       "n":
-      - (city) block
+      - block (<em>approximately cuboid or rectangular object</em>)
+      n (city):
+      - block
     epo:
       s:
+      - bloko
+      s (urbo):
       - dombloko
     spa:
       s:
+      - bloque
+      s (ciudad):
       - cuadra
       - manzana
     deu:
@@ -95318,6 +95363,9 @@ darbe:
       Arabisa: ضربة &ldquo;darba&rdquo;
       Parsisa: ضربه &ldquo;zarbe&rdquo;
       Turkisa: darbe
+    natlang similar:
+      Putunhwa: 打 &quot;da&quot;
+      Rusisa: удар &quot;udar&quot;
 darbedo:
   term: darbedo
   word class: t
@@ -120725,6 +120773,47 @@ duagon:
     - dua
     - +
     - -gon
+duajeksi:
+  term: duajeksi
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: bijection'
+      - bijective function
+      - one-to-one correspondence
+    epo:
+    - - 's: bijekcio'
+      - dissurĵeto
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - bijection
+      - bijective function
+      - one-to-one correspondence
+    epo:
+      s:
+      - bijekcio
+      - dissurĵeto
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - dua
+    - +
+    - jeksi
 dualabyali:
   term: dualabyali
   word class: t
@@ -126483,6 +126572,78 @@ duxejel:
     - duxe
     - +
     - jel
+duxekapi:
+  term: duxekapi
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: shower head'
+    epo:
+    - - 's: duŝilo'
+      - duŝkapo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - shower head
+    epo:
+      s:
+      - duŝilo
+      - duŝkapo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - duxe
+    - +
+    - kapi
+duxekurtina:
+  term: duxekurtina
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: shower curtain'
+    epo:
+    - - 's: duŝkurteno'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - shower curtain
+    epo:
+      s:
+      - duŝkurteno
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - duxe
+    - +
+    - kurtina
 duzuka:
   term: duzuka
   word class: b
@@ -126662,7 +126823,7 @@ dwanmaux:
     - +
     - maux
     natlang similar:
-      Doycisa: Spitsmaus
+      Doycisa: Spitzmaus
       Niponsa: 尖鼠
       Putunhwa: 尖鼠
       Turkisa: sivri fare
@@ -131655,6 +131816,43 @@ eletrigitara:
     - eletri
     - +
     - gitara
+eletrihole:
+  term: eletrihole
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: (electrical) socket'
+      - outlet
+    epo:
+    - - 's: ŝtopilingo'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - (electrical) socket
+      - outlet
+    epo:
+      s:
+      - ŝtopilingo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - eletri
+    - +
+    - hole
 eletrikaxa:
   term: eletrikaxa
   word class: b
@@ -131774,6 +131972,41 @@ eletrili:
     - eletri
     - +
     - -li
+eletriplagu:
+  term: eletriplagu
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: (electrical) plug'
+    epo:
+    - - 's: elektra ŝtopilo'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - (electrical) plug
+    epo:
+      s:
+      - elektra ŝtopilo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - eletri
+    - +
+    - plagu
 eletriplaka:
   term: eletriplaka
   word class: b.oj
@@ -135481,6 +135714,43 @@ ergokalya:
     - -kal
     - +
     - -ya
+ergomesa:
+  term: ergomesa
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: workbench'
+    epo:
+    - - 's: labortablo'
+      - stablo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - workbench
+    epo:
+      s:
+      - labortablo
+      - stablo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - ergo
+    - +
+    - mesa
 ergomon:
   term: ergomon
   word class: b
@@ -184705,6 +184975,41 @@ gardan:
       Hindi: गरदन &ldquo;garadan&rdquo;
       Parsisa: گردن &ldquo;gardan&rdquo;
       Turkisa: gerdan - infragardan
+gardanbelo:
+  term: gardanbelo
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: mane'
+    epo:
+    - - 's: kolhararo'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - mane
+    epo:
+      s:
+      - kolhararo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - gardan
+    - +
+    - belo
 gardanbendu:
   term: gardanbendu
   word class: b
@@ -193107,6 +193412,78 @@ golfu:
       Telugusa: గోల్ఫ్ &ldquo;golp&rdquo;
       Turkisa: golf
       Vyetnamsa: g&ocirc;n
+golfubol:
+  term: golfubol
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: golfball'
+    epo:
+    - - 's: golfpilko'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - golfball
+    epo:
+      s:
+      - golfpilko
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - golfu
+    - +
+    - bol
+golfugumbo:
+  term: golfugumbo
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: (golf) club'
+    epo:
+    - - 's: (golfo)klabo'
+      - golfobastono
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - (golf) club
+    epo:
+      s:
+      - (golfo)klabo
+      - golfobastono
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - golfu
+    - +
+    - gumbo
 golje:
   term: golje
   word class: b
@@ -216691,6 +217068,41 @@ hoki:
       Swahilisa: hoki
       Telugusa: హాకీ &ldquo;haki&rdquo;
       Turkisa: hokey
+hokigumbo:
+  term: hokigumbo
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: hockey stick'
+    epo:
+    - - 's: hokebastono'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - hockey stick
+    epo:
+      s:
+      - hokebastono
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - hoki
+    - +
+    - gumbo
 hokiyen:
   term: hokiyen
   word class: b
@@ -216829,6 +217241,8 @@ hole:
       - casing
       - holster
       - holder
+      - socket
+      - outlet
     epo:
     - - 's: ingo'
     spa:
@@ -216868,6 +217282,8 @@ hole:
       - casing
       - holster
       - holder
+      - socket
+      - outlet
     epo:
       s:
       - ingo
@@ -216910,6 +217326,41 @@ hole:
     natlang:
       Doycisa: H&uuml;lle
       Hindi: खोल &ldquo;kol&rdquo;
+holebloke:
+  term: holebloke
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: power strip'
+    epo:
+    - - 's: elektra plurkonektilo'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - power strip
+    epo:
+      s:
+      - elektra plurkonektilo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - hole
+    - +
+    - bloke
 holmyum:
   term: holmyum
   word class: b
@@ -230318,14 +230769,21 @@ injeksi:
     - - 'n: injection'
       - shot
       - jab
+    - - 'n: injection'
+      - injective function
+      - one-to-one function
     - - 'v.tr: inject'
     epo:
     - - 's: injekto'
       - enŝprucigo
+    - - 's: disĵeto'
+      - enjekcio
     - - 'v.tr: injekti'
       - enŝprucigi
     spa:
     - - 's: inyección'
+    - - 's: inyección'
+      - aplicación inyectiva
     - - 'v.tr: inyectar'
     deu: []
     fra: []
@@ -230337,20 +230795,21 @@ injeksi:
     eng:
       "n":
       - injection
-      - shot
-      - jab
+      - injective function
+      - one-to-one function
       v.tr:
       - inject
     epo:
       s:
-      - injekto
-      - enŝprucigo
+      - disĵeto
+      - enjekcio
       v.tr:
       - injekti
       - enŝprucigi
     spa:
       s:
       - inyección
+      - aplicación inyectiva
       v.tr:
       - inyectar
     deu: []
@@ -252446,6 +252905,41 @@ jubinkeke:
     - jubin
     - +
     - keke
+jubinrande:
+  term: jubinrande
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: cheese grater'
+    epo:
+    - - 's: fromaĝraspilo'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - cheese grater
+    epo:
+      s:
+      - fromaĝraspilo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - jubin
+    - +
+    - rande
 jubinsui:
   term: jubinsui
   word class: b
@@ -260154,6 +260648,45 @@ kakoku:
       Telugusa: కోకిల &ldquo;kokila&rdquo;
       Turkisa: guguk
       Vyetnamsa: họ cu cu &ldquo;ho ku ku&rdquo;
+kakokusatu:
+  term: kakokusatu
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: cuckoo clock'
+    epo:
+    - - 's: kukolhorloĝo'
+      - kukuhorloĝo
+      - ŝvarcvalda horloĝo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - cuckoo clock
+    epo:
+      s:
+      - kukolhorloĝo
+      - kukuhorloĝo
+      - ŝvarcvalda horloĝo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - kakoku
+    - +
+    - satu
 kaku:
   term: kaku
   word class: b.oj.ru
@@ -268762,6 +269295,76 @@ kari:
     natlang:
       Hindi: खरीद &ldquo;karid&rdquo;
       Parsisa: خرید &ldquo;harid&rdquo;, خر &ldquo;har&rdquo;
+karibao:
+  term: karibao
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: shopping bag'
+    epo:
+    - - 's: aĉettaŝo'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - shopping bag
+    epo:
+      s:
+      - aĉettaŝo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - kari
+    - +
+    - bao
+karibasketo:
+  term: karibasketo
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: shopping basket'
+    epo:
+    - - 's: aĉetkorbeto'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - shopping basket
+    epo:
+      s:
+      - aĉetkorbeto
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - kari
+    - +
+    - basketo
 karibe:
   term: Karibe
   word class: su n
@@ -268928,6 +269531,41 @@ kariible:
     - kari
     - +
     - ible
+karikareto:
+  term: karikareto
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: shopping cart'
+    epo:
+    - - 's: aĉetĉareto'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - shopping cart
+    epo:
+      s:
+      - aĉetĉareto
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - kari
+    - +
+    - kareto
 karisma:
   term: karisma
   word class: b
@@ -272411,6 +273049,41 @@ katinaya:
     - katina
     - +
     - -ya
+katitora:
+  term: katitora
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: (lawn) mower'
+    epo:
+    - - 's: gazontondilo'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - (lawn) mower
+    epo:
+      s:
+      - gazontondilo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - kati
+    - +
+    - tora
 katitul:
   term: katitul
   word class: b
@@ -273069,6 +273742,41 @@ kawcu:
       Pilipinasa: kawtso
       Turkisa: kau&ccedil;uk
       Vyetnamsa: cao su
+kawcubendu:
+  term: kawcubendu
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: rubber band'
+    epo:
+    - - 's: kaŭĉuka bendo'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - rubber band
+    epo:
+      s:
+      - kaŭĉuka bendo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - kawcu
+    - +
+    - bendu
 kawculi:
   term: kawculi
   word class: t
@@ -274233,6 +274941,50 @@ kazakiyen:
     - kazaki
     - +
     - -yen
+kazu:
+  term: kazu
+  word class: b
+  category: root
+  trans:
+    eng:
+    - - 'n: kazoo'
+    epo:
+    - - 's: kazuo (<em>muzikilo</em>)'
+      - (muzika) zumilo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - kazoo
+    epo:
+      s:
+      - kazuo (<em>muzikilo</em>)
+      - (muzika) zumilo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    natlang:
+      Doycisa: Kazoo
+      Englisa: kazoo
+      Espanisa: kazoo
+      Fransesa: kazoo, gazou
+      Indonesisa: kazoo
+      Koreasa: 카주 &ldquo;kaju&rdquo;
+      Niponsa: カズー &ldquo;kazu&rdquo;
+      Parsisa: کازو &ldquo;kazu&rdquo;
+      Putunhwa: 卡祖笛 &ldquo;kazudi&rdquo;
+      Rusisa: казу &ldquo;kazu&rdquo;
 ke:
   term: ke
   word class: 'tabel: d'
@@ -275618,6 +276370,41 @@ kendi:
       Niponsa: キャンディ &ldquo;kyandi&rdquo;
       Pilipinasa: kendi
       Telugusa: కలకండ &ldquo;kalakanda&rdquo;
+kendifasul:
+  term: kendifasul
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: jelly bean'
+    epo:
+    - - 's: bombona fazeolo'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - jelly bean
+    epo:
+      s:
+      - bombona fazeolo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - kendi
+    - +
+    - fasul
 kentan:
   term: kentan
   word class: b.oj
@@ -294750,6 +295537,41 @@ koton:
       Koreasa: 코튼 &ldquo;kotun&rdquo;
       Niponsa: コットン &ldquo;koton&rdquo;
       Pilipinasa: koton
+kotonkendi:
+  term: kotonkendi
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: cottoncandy'
+    epo:
+    - - 's: sukerŝpinaĵo'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - cottoncandy
+    epo:
+      s:
+      - sukerŝpinaĵo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - koton
+    - +
+    - kendi
 kotonli:
   term: kotonli
   word class: t
@@ -432869,6 +433691,41 @@ populerya:
     - populer
     - +
     - -ya
+populexi:
+  term: populexi
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: buzzword'
+    epo:
+    - - 's: moda termino'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - buzzword
+    epo:
+      s:
+      - moda termino
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - popu
+    - +
+    - lexi
 por:
   term: por
   word class: p
@@ -469289,6 +470146,45 @@ sapatudukan:
     - sapatu
     - +
     - dukan
+sapatukordo:
+  term: sapatukordo
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: shoelace'
+      - shoestring
+    epo:
+    - - 's: ŝulaĉo'
+      - ŝuŝnuro
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - shoelace
+      - shoestring
+    epo:
+      s:
+      - ŝulaĉo
+      - ŝuŝnuro
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - sapatu
+    - +
+    - kordo
 sapfo:
   term: Sapfo
   word class: su n
@@ -498209,6 +499105,47 @@ supraidi:
     - supra-
     - +
     - idi
+suprajeksi:
+  term: suprajeksi
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: surjection'
+      - surjective function
+      - onto function
+    epo:
+    - - 's: surjekcio'
+      - surĵeto
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - surjection
+      - surjective function
+      - onto function
+    epo:
+      s:
+      - surjekcio
+      - surĵeto
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - supra
+    - +
+    - jeksi
 suprakowa:
   term: suprakowa
   word class: b
@@ -505793,6 +506730,41 @@ taluji:
       Arabisa: ثلج &ldquo;talj&rdquo;
       Indonesisa: salju
       Swahilisa: theluji
+talujibol:
+  term: talujibol
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: snowball'
+    epo:
+    - - 's: neĝbulo'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - snowball
+    epo:
+      s:
+      - neĝbulo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - taluji
+    - +
+    - bol
 talujibunhway:
   term: talujibunhway
   word class: b
@@ -505851,6 +506823,41 @@ talujibunhway:
     - taluji
     - +
     - bunhway
+talujiesfer:
+  term: talujiesfer
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: snowglobe'
+    epo:
+    - - 's: neĝoglobo'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - snowglobe
+    epo:
+      s:
+      - neĝoglobo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - taluji
+    - +
+    - esfer
 talujimon:
   term: talujimon
   word class: b
@@ -526807,6 +527814,41 @@ trafiko:
       Swahilisa: trafiki
       Telugusa: ట్రాఫిక్ &ldquo;trapik&rdquo;
       Turkisa: trafik
+trafikokonus:
+  term: trafikokonus
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: traffic cone'
+    epo:
+    - - 's: trafikkonuso'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - traffic cone
+    epo:
+      s:
+      - trafikkonuso
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - trafiko
+    - +
+    - konus
 trafikolumin:
   term: trafikolumin
   word class: d
@@ -534224,6 +535266,41 @@ twalete:
       Niponsa: トイレット &ldquo;toireto&rdquo;
       Parsisa: توالت &ldquo;tualet&rdquo;
       Turkisa: tuvalet
+twaletebroxa:
+  term: twaletebroxa
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: toilet brush'
+    epo:
+    - - 's: neceseja broso'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - toilet brush
+    epo:
+      s:
+      - neceseja broso
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - twalete
+    - +
+    - broxa
 twaletekamer:
   term: twaletekamer
   word class: b
@@ -535890,6 +536967,52 @@ ukrainayen:
     - ukraina
     - +
     - -yen
+ukulele:
+  term: ukulele
+  word class: b
+  category: root
+  trans:
+    eng:
+    - - 'n: ukulele'
+    epo:
+    - - 's: ukulelo'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - ukulele
+    epo:
+      s:
+      - ukulelo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    natlang:
+      Arabisa: أكلال &ldquo;uklal&rdquo;
+      Doycisa: Ukulele
+      Englisa: ukulele
+      Espanisa: ukulele
+      Fransesa: ukul&eacute;l&eacute;
+      Indonesisa: ukulele
+      Koreasa: 우쿨렐레 &ldquo;ukullelle&rdquo;
+      Niponsa: ウクレレ &ldquo;ukurere&rdquo;
+      Parsisa: یوکللی &ldquo;yukoleli&rdquo;
+      Putunhwa: 乌克丽丽 &ldquo;ukelili&rdquo;
+      Rusisa: укулеле &ldquo;ukulele&rdquo;
+      Swahilisa: ukulele
+      Turkisa: ukulele
+      Vyetnamsa: ukulele
 ukungu:
   term: ukungu
   word class: b
@@ -539726,6 +540849,41 @@ utu:
       Putunhwa: 熨斗 &ldquo;undow&rdquo;
       Rusisa: утюг &ldquo;utyug&rdquo;
       Turkisa: '&uuml;t&uuml;'
+ututahta:
+  term: ututahta
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: ironing board'
+    epo:
+    - - 's: gladotabulo'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - ironing board
+    epo:
+      s:
+      - gladotabulo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - utu
+    - +
+    - tahta
 uvula:
   term: uvula
   word class: b
@@ -550923,6 +552081,41 @@ wenwenne:
     - wenwen
     - +
     - -ne
+wenwentul:
+  term: wenwentul
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: buzzer'
+    epo:
+    - - 's: zumilo'
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - buzzer
+    epo:
+      s:
+      - zumilo
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - wenwen
+    - +
+    - -tul
 wenxi:
   term: wenxi
   word class: t
