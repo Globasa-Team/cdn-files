@@ -2014,6 +2014,7 @@ abces:
     - - 's: absceso'
     spa:
     - - 's: absceso'
+      - forúnculo
     deu:
     - - 'S: Abszess'
       - Furunkel
@@ -2041,6 +2042,7 @@ abces:
     spa:
       s:
       - absceso
+      - forúnculo
     deu:
       S:
       - Abszess
@@ -154001,6 +154003,106 @@ falso:
       Fransesa: faux
       Indonesisa: palsu
       Rusisa: фальшивый &ldquo;falxiviy&rdquo;
+falsoxahedi:
+  term: falsoxahedi
+  word class: b.oj
+  category: derived
+  trans:
+    eng:
+    - - 'n: perjury'
+      - false testimony
+      - false witness
+    - - 'v.tr: falsely testify'
+      - perjure oneself
+      - bear false witness
+    epo:
+    - - 's: ĵurrompo'
+      - falsa ĵuro
+      - falsa atesto
+    - - ĵurrompi
+      - false ĵuri
+      - false atesti
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - perjury
+      - false testimony
+      - false witness
+      v.tr:
+      - falsely testify
+      - perjure oneself
+      - bear false witness
+    epo:
+      s:
+      - ĵurrompo
+      - falsa ĵuro
+      - falsa atesto
+      verb:
+      - ĵurrompi
+      - false ĵuri
+      - false atesti
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - falso
+    - +
+    - xahedi
+falsoxahediyen:
+  term: falsoxahediyen
+  word class: b
+  category: derived
+  trans:
+    eng:
+    - - 'n: perjurer'
+      - false witness
+    epo:
+    - - 's: ĵurrompanto'
+      - falsĵuranto
+      - falsatestanto
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  trans_v2:
+    eng:
+      "n":
+      - perjurer
+      - false witness
+    epo:
+      s:
+      - ĵurrompanto
+      - falsĵuranto
+      - falsatestanto
+    spa: []
+    deu: []
+    fra: []
+    rus: []
+    zho: []
+    hin: []
+    ara: []
+  etymology:
+    derived:
+    - falso
+    - +
+    - xahedi
+    - +
+    - -yen
 falsoxey:
   term: falsoxey
   word class: b
@@ -193457,7 +193559,7 @@ golfubol:
   category: derived
   trans:
     eng:
-    - - 'n: golfball'
+    - - 'n: golf ball'
     epo:
     - - 's: golfpilko'
     spa: []
@@ -193470,7 +193572,7 @@ golfubol:
   trans_v2:
     eng:
       "n":
-      - golfball
+      - golf ball
     epo:
       s:
       - golfpilko
