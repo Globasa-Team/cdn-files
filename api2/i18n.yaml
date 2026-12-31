@@ -1545,137 +1545,144 @@ por:
   App Name: "Dicion\xE1rio de Globasa"
   Missing Interface Text Translation: "[Texto sem tradu\xE7\xE3o]"
   Side Bar, Menu, Footer: ""
-  search natlang placeholder: ""
-  search worldlang placeholder: ""
-  search button: ""
-  word classes link: ""
-  random word button: ""
-  all words button: ""
-  tools button: ""
-  globasa link: ""
-  github link: ""
-  report link: ""
-  api link: ""
+  search natlang placeholder: "Pesquisa em Portugu\xEAs"
+  search worldlang placeholder: Pesquisa em Globasa
+  search button: Pesquisar
+  word classes link: Classes de Palavra
+  random word button: "Palavra Aleat\xF3ria"
+  all words button: "Listas de Vocabul\xE1rio"
+  tools button: Ferramentas Administrativas
+  globasa link: Globasa
+  github link: GitHub
+  report link: Reportar Problemas
+  api link: API
   Entry view: ""
-  entry translation missing: ""
-  derived word list: ""
-  synonym sentence: ""
-  synonyms sentence: ""
-  antonym sentence: ""
-  antonyms sentence: ""
-  Example: ""
+  entry translation missing: "[Texto sem tradu\xE7\xE3o]"
+  derived word list: Palavras Derivadas
+  synonym sentence: "Sin\xF4nimo: %1$s"
+  synonyms sentence: "Sin\xF4nimos: %1$s"
+  antonym sentence: "Ant\xF4nimo: %1$s "
+  antonyms sentence: "Ant\xF4nimos: %1$s"
+  Example: 'Exemplo: %1$s'
   Word Link: link da palavra
-  ipa link: ""
+  ipa link: "pron\xFAncia"
   Etymology: 'Etimologia: %1$s'
-  entry etymology header: ""
-  entry etymology a priori text: ""
-  entry etymology kwasilexi header: ""
-  entry etymology am oko header: ""
-  entry etymology am kompara header: ""
-  entry etymology link: ""
-  etymology link: ""
-  entry natlang similar header: ""
-  natlang search title bar: ""
-  tags title: ""
-  single tag view: ""
-  tags links: ""
-  tags random word: ""
-  entry note am oko: ""
-  entry note kurto lexi: ""
-  entry note kompara: ""
-  entry note Am oko tabellexi: ""
-  entry note gramati: ""
-  entry note gramati inharelexi: ""
-  entry note gramati tabellexi: ""
+  entry etymology header: Etimologia
+  entry etymology a priori text: a priori
+  entry etymology kwasilexi header: Onomatopeia
+  entry etymology am oko header: Ver
+  entry etymology am kompara header: Comparar com
+  entry etymology link: Ver link externo.
+  etymology link: Ver link externo.
+  entry natlang similar header: "Suporte etimol\xF3gico"
+  natlang search title bar: "Portugu\xEAs \U0001F852 Globasa"
+  tags title: "Listas de vocabul\xE1rio"
+  single tag view: "Lista de vocabul\xE1rio"
+  tags links: "Listas de vocabul\xE1rio: %1$s"
+  tags random word: "Palavra Aleat\xF3ria"
+  entry note am oko: Ver
+  entry note kurto lexi: "Contra\xE7\xE3o de"
+  entry note kompara: Comparar significado com
+  entry note Am oko tabellexi: Ver [Correlativos](https://xwexi.globasa.net/por/gramati/tabellexi)
+  entry note gramati: Ver
+  entry note gramati inharelexi: "Palavras de Conte\xFAdo"
+  entry note gramati tabellexi: Correlativos
   entry note Nota: ""
-  entry rhymes header: ""
+  entry rhymes header: Palavras que rimam sem terminar em %1$s
   Natlang stats: ""
-  natlangs title: ""
-  natlangs language view title: ""
+  natlangs title: "Estat\xEDsticas Etimol\xF3gicas"
+  natlangs language view title: '%1$s'
   Tools: ""
-  homonym terminator title: ""
-  homonym terminator description: ""
-  homonym terminator new placeholder: ""
-  homonym terminator new button: ""
-  homonym terminator conflicting msg: ""
-  homonym terminator none found: ""
-  homonym terminator word exists title: ""
-  homonym terminator word exists: ""
-  minimum pair title: ""
-  minimum pair description: ""
-  minimum pair new placeholder: ""
-  minimum pair new button: ""
-  minimum pair result diff: ""
-  candidate check title: ""
-  candidate check placeholder: ""
-  candidate check button: ""
-  candidate check description: ""
-  none found: ""
-  translation aide title: ""
-  translation aide description: ""
-  translation aide translate button: ""
-  ipa converter title: ""
-  ipa converter description: ""
-  ipa converter instructions: ""
-  ipa converter input placeholder: ""
-  ipa converter button: ""
-  ipa converter-ssml button: ""
-  ipa converter output label: ""
-  ipa converter ipa placeholder: ""
+  homonym terminator title: "Encontrar hom\xF4nimos"
+  homonym terminator description: "Encontre pares id\xEAnticos de palavras que seriam
+    gerados com a introdu\xE7\xE3o do radical candidato."
+  homonym terminator new placeholder: Inserir palavra candidata
+  homonym terminator new button: Encontrar pares
+  homonym terminator conflicting msg: 'Palavras conflitantes:'
+  homonym terminator none found: "N\xE3o foram detectados hom\xF4nimos potenciais"
+  homonym terminator word exists title: "J\xE1 existe"
+  homonym terminator word exists: "A palavra %1$s j\xE1 existe."
+  minimum pair title: "Encontrar pares m\xEDnimos"
+  minimum pair description: Encontre palavras similares demais ao radical candidato.
+  minimum pair new placeholder: Inserir palavra candidata
+  minimum pair new button: Gerar pares
+  minimum pair result diff: "Pares com diferen\xE7a de %1$s letra(s):"
+  candidate check title: "Avalia\xE7\xE3o de Palavra Candidata"
+  candidate check placeholder: Palavra Candidata
+  candidate check button: Avaliar
+  candidate check description: "Procurar hom\xF4nimos ou pares m\xEDnimos."
+  none found: Nenhum encontrado
+  translation aide title: "Assistente de Tradu\xE7\xE3o"
+  translation aide description: "Assistente experimental de tradu\xE7\xE3o. Ao introduzir
+    texto em Globasa, esta ferramenta pesquisar\xE1 cada palavra. Serve para encontrar
+    a tradu\xE7\xE3o de cada palavra em uma frase ou par\xE1grafo inteiro de uma vez
+    s\xF3."
+  translation aide translate button: "Obter tradu\xE7\xF5es"
+  ipa converter title: Conversor de AFI
+  ipa converter description: "Converta texto em Globasa ao Alfabeto Fon\xE9tico Internacional
+    (AFI) para aplicativos de  convers\xE3o de texto a fala."
+  ipa converter instructions: 'Insira o texto em Globasa abaixo e clique em Converter
+    a AFI:'
+  ipa converter input placeholder: Inserir texto em Globasa aqui.
+  ipa converter button: Converter a AFI
+  ipa converter-ssml button: Converter a SSML
+  ipa converter output label: 'Texto em AFI:'
+  ipa converter ipa placeholder: "A translitera\xE7\xE3o em AFI aparecer\xE1 aqui."
   Search view: ""
-  search result title: ""
-  no matches found: ""
+  search result title: Resultados da Pesquisa
+  no matches found: Nenhuma palavra corresponde a sua pesquisa.
   index view: ""
   Feedback View: ""
-  feedback title: ""
-  email?: ""
-  subject?: ""
-  message?: ""
-  feedback send button: ""
-  feedback site error: ""
-  feedback lang sug: ""
-  feedback other: ""
+  feedback title: "Feedback/Relat\xF3rio"
+  email?: "Seu endere\xE7o de email:"
+  subject?: 'Assunto:'
+  message?: 'Sua mensagem:'
+  feedback send button: Enviar
+  feedback site error: Erro de tecnologia do site
+  feedback lang sug: "Erro de conte\xFAdo"
+  feedback other: "Outro / N\xE3o sei"
   Alphabetical Dictionary View: ""
-  browse title: ""
-  browse filters header: ""
-  browse filter by letter header: ""
-  browse filter by class header: ""
-  browse filter by category header: ""
+  browse title: "Dicion\xE1rio Alfab\xE9tico"
+  browse filters header: Filtros
+  browse filter by letter header: Primeira letra
+  browse filter by class header: Classe da palavra
+  browse filter by category header: Categoria da Entrada
   Linguistic terms: ""
-  affix: ""
-  affixes: ""
-  root: ""
-  roots: ""
-  bound root: ""
-  proper noun: ""
-  proper word: ""
-  proper nouns: ""
-  phrase: ""
-  phrases: ""
-  derived word: ""
-  derived words: ""
-  derivation: ""
-  category all: ""
-  letter all: ""
+  affix: Afixo
+  affixes: Afixos
+  root: Radical
+  roots: Radicais
+  bound root: Radical vinculada
+  proper noun: "Substantivo pr\xF3prio"
+  proper word: "Termo pr\xF3prio"
+  proper nouns: "Substantivos pr\xF3prios"
+  phrase: Frase
+  phrases: Frases
+  derived word: Palavra derivada
+  derived words: Derivada
+  derivation: "Deriva\xE7\xE3o"
+  category all: todas
+  letter all: todas
   Reports/Admin: ""
-  report list title: ""
-  report list description: ""
-  report import title: ""
-  report import description: ""
-  report new entries title: ""
-  report new entries description: ""
-  report updated entries title: ""
-  report updated entries description: ""
-  report removed entries title: ""
-  report removed entries description: ""
-  report all entries title: ""
-  report all entries description: ""
-  report entry missing msg: ""
+  report list title: "Relat\xF3rios"
+  report list description: "Relat\xF3rios di\xE1rios da lista de palavras importada."
+  report import title: "Relat\xF3rio de An\xE1lise"
+  report import description: Erros e avisos detectados ao importar a lista de palavras.
+  report new entries title: "Relat\xF3rio de Novas Entradas"
+  report new entries description: "Novas entradas que foram adicionadas ao dicion\xE1rio."
+  report updated entries title: "Relat\xF3rio de Entradas Atualizadas"
+  report updated entries description: "Entradas atualizadas no dicion\xE1rio."
+  report removed entries title: "Relat\xF3rio de Entradas Removidas"
+  report removed entries description: "Entradas que foram removidas do dicion\xE1rio."
+  report all entries title: "Relat\xF3rio de Todas as Altera\xE7\xF5es de Entrada"
+  report all entries description: Lista todas as entradas que foram adicionadas, removidas
+    ou atualizadas.
+  report entry missing msg: Entrada foi removida ou renomeada.
   Site Configuration Strings: ""
   "": ""
-  site_name_full: ""
-  site_name_short: ""
-  site_slogan: ""
-  site_owner: ""
-  site_lang: ""
+  site_name_full: Menalari fe Globasa
+  site_name_short: Globasa
+  site_slogan: Basa de Globayen
+  site_owner: Team Globasa
+  site_lang: Globasa
 ...

@@ -267025,16 +267025,16 @@ kapi:
   category: root
   trans:
     eng:
-    - - 'n: head'
+    - - 'n (anatomical): head'
     - - 'n: top'
     - - 'v.tr: be on top (of)'
     epo:
-    - - 's: kapo'
+    - - 's (anatomia): kapo'
     - - 's: supro'
     - - 'v.tr: esti supre (de)'
       - esti ĉe la supro (de)
     spa:
-    - - 's: cabeza'
+    - - 's (anatómico): cabeza'
     - - 's: cima'
       - parte superior
     - - 'v.tr: estar encima (de)'
@@ -267065,17 +267065,23 @@ kapi:
     - - 'اسم: رَأْس؛ اسم: قِمَّة، أَعْلَى'
   trans_v2:
     eng:
+      n (anatomical):
+      - head
       "n":
       - top
       v.tr:
       - be on top (of)
     epo:
+      s (anatomia):
+      - kapo
       s:
       - supro
       v.tr:
       - esti supre (de)
       - esti ĉe la supro (de)
     spa:
+      s (anatómico):
+      - cabeza
       s:
       - cima
       - parte superior
@@ -275746,7 +275752,7 @@ ke_haberi:
   trans:
     eng:
     - - 'interj: what''s new'
-      - how's it (been) (going)
+      - how's it (been) going
       - what's up
     epo:
     - - 'interj: kio okazas'
@@ -275761,7 +275767,7 @@ ke_haberi:
     eng:
       interj:
       - what's new
-      - how's it (been) (going)
+      - how's it (been) going
       - what's up
     epo:
       interj:
@@ -275778,6 +275784,12 @@ ke_haberi:
     - ke
     - ','
     - haberi
+    natlang similar:
+      Hindi: क्या ख़बर &ldquo;kya habar&rdquo;
+      Masrili Arabisa: إيه الأخبار &ldquo;eh il-ahbar&rdquo;
+      Parsisa: چه خبر &ldquo;ce habar&rdquo;
+      Swahilisa: habari gani
+      Turkisa: ne haber
 kebabu:
   term: kebabu
   word class: b
@@ -493417,7 +493429,8 @@ somnofilosis:
   trans:
     eng:
     - - 'n: narcolepsy'
-    epo: []
+    epo:
+    - - 's: narkolepsio'
     spa: []
     deu: []
     fra: []
@@ -493429,7 +493442,9 @@ somnofilosis:
     eng:
       "n":
       - narcolepsy
-    epo: []
+    epo:
+      s:
+      - narkolepsio
     spa: []
     deu: []
     fra: []
@@ -493437,7 +493452,13 @@ somnofilosis:
     zho: []
     hin: []
     ara: []
-  etymology: ""
+  etymology:
+    derived:
+    - somno
+    - +
+    - -fil
+    - +
+    - osis
 somnogi:
   term: somnogi
   word class: b.oj
@@ -493494,7 +493515,12 @@ somnojogay:
   trans:
     eng:
     - - 'n: sleep disorder'
-    epo: []
+      - somnipathy
+    epo:
+    - - 's: misdormo'
+      - dormomiso
+      - misordo de dormo
+      - somnipatio
     spa: []
     deu: []
     fra: []
@@ -493506,7 +493532,13 @@ somnojogay:
     eng:
       "n":
       - sleep disorder
-    epo: []
+      - somnipathy
+    epo:
+      s:
+      - misdormo
+      - dormomiso
+      - misordo de dormo
+      - somnipatio
     spa: []
     deu: []
     fra: []
@@ -493514,7 +493546,11 @@ somnojogay:
     zho: []
     hin: []
     ara: []
-  etymology: ""
+  etymology:
+    derived:
+    - somno
+    - +
+    - jogay
 somnokamer:
   term: somnokamer
   word class: b
@@ -499156,7 +499192,7 @@ sunacinon:
   category: derived
   trans:
     eng:
-    - - 'n: arteficial intelligence'
+    - - 'n: artificial intelligence'
     epo:
     - - 's: artefarita intelekto'
       - artefarita inteligenteco
@@ -499170,7 +499206,7 @@ sunacinon:
   trans_v2:
     eng:
       "n":
-      - arteficial intelligence
+      - artificial intelligence
     epo:
       s:
       - artefarita intelekto
@@ -552644,7 +552680,7 @@ waturuho:
   category: derived
   trans:
     eng:
-    - - 'n: zeitgeit'
+    - - 'n: zeitgeist'
       - spirit of the age
     epo:
     - - 's: spirito de la epoko'
@@ -552659,7 +552695,7 @@ waturuho:
   trans_v2:
     eng:
       "n":
-      - zeitgeit
+      - zeitgeist
       - spirit of the age
     epo:
       s:
